@@ -1,9 +1,9 @@
-H3VR2 Quest 한국어 패치 0.5.6
+H3VR2 Quest 한국어 패치 0.5.7
 제작자 · 제콜 (ZECOLE) | https://www.youtube.com/@zecole
 저장소: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch
 문의: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/issues/new/choose
 
-지원: Meta Quest 단독판 20261124C / versionCode 200542, Quest 3 / Quest 3S (실기 검증은 Quest 3).
+지원: Meta Quest 단독판 20261130D / versionCode 200551, Quest 3 / Quest 3S (실기 검증은 Quest 3).
 정확한 원본 APK와 데이터 체크섬까지 일치해야 설치합니다.
 다른 게임 버전, Steam/PCVR, Android 휴대폰 설치는 지원하지 않습니다.
 
@@ -17,12 +17,9 @@ H3VR2 Quest 한국어 패치 0.5.6
 5. ‘설치 완료’를 확인한 다음 게임을 실행합니다. 작업 중 USB를 분리하지 마세요.
 새 한글패치 버전이 나오면 런처가 ‘업데이트 있음’으로 알려 줍니다.
 
-0.5.6 변경 내용
-- 게임 업데이트(20261124C / 200542) 대응: 0.5.5까지의 번역을 새 게임 데이터로 모두 옮겼습니다.
-- 새 날씨 ‘한파’·‘폭염’, 허브 날씨 선택 ‘무작위’를 번역했습니다.
-- 기차역 날씨 예보판(‘날씨’·‘예보:’)과 새 방의 ATM 화면을 번역했습니다.
-- 설정 메뉴 새 항목 ‘시간 폭풍 멀미 방지’와 ‘게임플레이’ 분류 이름을 번역했습니다.
-- 날씨 점수 보너스 표시(예: +20% XP)는 게임 코드가 쓰는 문구라 영어로 남습니다.
+0.5.7 변경 내용
+- 게임 핫픽스(20261130D / 200551) 대응: 0.5.6까지의 번역을 새 게임 데이터로 모두 옮겼습니다.
+- 게임이 바꾼 작업 목표 문구 4개(‘시설에서 …’)와 새 작업 템플릿 ‘육체 강화: 공격’을 번역했습니다.
 이전 버전 변경 내용: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases
 
 제거·복구
@@ -32,12 +29,12 @@ H3VR2 Quest 한국어 패치 0.5.6
 USB 분리 등으로 중단되면 다시 연결하고 런처에서 다시 실행하면 기록과 해시를 검사하여 이어서 처리합니다.
 불명확한 상태에서는 자동 삭제하지 않으므로 백업과 로그를 보존하여 문의해 주세요.
 예전 설치기 EXE로 설치했어도 런처가 같은 백업과 기록을 이어서 사용합니다.
-PC: %LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200542
-기기: /sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-original-200542
+PC: %LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200551
+기기: /sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-original-200551
 원본 백업은 제거 후에도 복구 안전성을 위해 보존합니다.
 
 게임 업데이트 후
-게임이 20261124C로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.5.5 이하)가 사라집니다.
+게임이 20261130D로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.5.6 이하)가 사라집니다.
 런처에서 ‘한글패치 설치’로 다시 설치하면 됩니다.
 
 필수 환경

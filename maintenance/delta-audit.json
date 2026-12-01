@@ -1,7 +1,7 @@
 {
-  "source_bytes": 2659888910,
-  "target_bytes": 2698454833,
-  "payload_bytes": 93545405,
+  "source_bytes": 2659888886,
+  "target_bytes": 2698455824,
+  "payload_bytes": 93544807,
   "sections": [
     {
       "name": "manifest",
@@ -15,9 +15,9 @@
       "name": "footlong.base",
       "type": "UABP",
       "operation": "bsdiff",
-      "source_bytes": 36050176,
-      "target_bytes": 35901459,
-      "payload_bytes": 6231154
+      "source_bytes": 36050673,
+      "target_bytes": 35902813,
+      "payload_bytes": 6230698
     },
     {
       "name": "footlong.base_Allies",
@@ -3775,72 +3775,72 @@
       "name": "footlong.base_PowerupCapsule_Cleanse",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 592152,
-      "target_bytes": 592152,
+      "source_bytes": 592182,
+      "target_bytes": 592182,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_Float",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 589532,
-      "target_bytes": 589532,
+      "source_bytes": 589599,
+      "target_bytes": 589599,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_Ghost",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 590384,
-      "target_bytes": 590384,
+      "source_bytes": 590410,
+      "target_bytes": 590410,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_Health",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 596784,
-      "target_bytes": 596784,
+      "source_bytes": 596819,
+      "target_bytes": 596819,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_InfiniteAmmo",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 591060,
-      "target_bytes": 591060,
+      "source_bytes": 591112,
+      "target_bytes": 591112,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_MuscleMeat",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 591853,
-      "target_bytes": 591853,
+      "source_bytes": 591912,
+      "target_bytes": 591912,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_QuadDamage",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 593176,
-      "target_bytes": 593176,
+      "source_bytes": 593188,
+      "target_bytes": 593188,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_Shield",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 591550,
-      "target_bytes": 591550,
+      "source_bytes": 591554,
+      "target_bytes": 591554,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PowerupCapsule_Slowmo",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 594230,
-      "target_bytes": 594230,
+      "source_bytes": 594263,
+      "target_bytes": 594263,
       "payload_bytes": 0
     },
     {
@@ -7567,9 +7567,9 @@
       "name": "footlong.base_Hub",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 34592748,
-      "target_bytes": 37160246,
-      "payload_bytes": 12473147
+      "source_bytes": 34591779,
+      "target_bytes": 37160259,
+      "payload_bytes": 12473448
     },
     {
       "name": "footlong.base_ProcGenDummyLightProbes",
@@ -7623,9 +7623,9 @@
       "name": "footlong.base_SceneDef_Sandbox_DevScene",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 18168134,
-      "target_bytes": 18197076,
-      "payload_bytes": 2465431
+      "source_bytes": 18168232,
+      "target_bytes": 18196750,
+      "payload_bytes": 2465642
     },
     {
       "name": "footlong.base_StartScreen",
@@ -11983,8 +11983,8 @@
       "name": "footlong.base_dedup_25ecfd63",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 10275,
-      "target_bytes": 10275,
+      "source_bytes": 10307,
+      "target_bytes": 10307,
       "payload_bytes": 0
     },
     {
@@ -13760,8 +13760,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 17569841,
-      "target_bytes": 20707683,
-      "payload_bytes": 9895310
+      "target_bytes": 20707283,
+      "payload_bytes": 9894656
     },
     {
       "name": "footlong.base_dedup_91d2814a",
