@@ -1,7 +1,7 @@
 {
-  "source_bytes": 2781252730,
-  "target_bytes": 2823112072,
-  "payload_bytes": 96881583,
+  "source_bytes": 2781254480,
+  "target_bytes": 2823114638,
+  "payload_bytes": 96882020,
   "sections": [
     {
       "name": "manifest",
@@ -15,9 +15,9 @@
       "name": "footlong.base",
       "type": "UABP",
       "operation": "bsdiff",
-      "source_bytes": 43002955,
-      "target_bytes": 43037845,
-      "payload_bytes": 6498712
+      "source_bytes": 43002998,
+      "target_bytes": 43038457,
+      "payload_bytes": 6499755
     },
     {
       "name": "footlong.base_Allies",
@@ -1959,184 +1959,184 @@
       "name": "footlong.base_Blondie",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6431839,
-      "target_bytes": 6431839,
+      "source_bytes": 6431922,
+      "target_bytes": 6431922,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_CoachGun12g",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 13638878,
-      "target_bytes": 13638878,
+      "source_bytes": 13638730,
+      "target_bytes": 13638730,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_ContenderG2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 386223,
-      "target_bytes": 386223,
+      "source_bytes": 386281,
+      "target_bytes": 386281,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_ContenderG2_22LR",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 9095725,
-      "target_bytes": 9095725,
+      "source_bytes": 9095761,
+      "target_bytes": 9095761,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_ContenderG2_223",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6092276,
-      "target_bytes": 6092276,
+      "source_bytes": 6092523,
+      "target_bytes": 6092523,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_COP357Derringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6981223,
-      "target_bytes": 6981223,
+      "source_bytes": 6981217,
+      "target_bytes": 6981217,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_DoubleDownDerringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5733668,
-      "target_bytes": 5733668,
+      "source_bytes": 5733832,
+      "target_bytes": 5733832,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_HS22Derringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6521915,
-      "target_bytes": 6521915,
+      "source_bytes": 6521987,
+      "target_bytes": 6521987,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_LancasterPistol",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7431079,
-      "target_bytes": 7431079,
+      "source_bytes": 7431061,
+      "target_bytes": 7431061,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MartiniHenry",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7215406,
-      "target_bytes": 7215406,
+      "source_bytes": 7215414,
+      "target_bytes": 7215414,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Model6Derringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6610900,
-      "target_bytes": 6610900,
+      "source_bytes": 6611053,
+      "target_bytes": 6611053,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Model95Derringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7287163,
-      "target_bytes": 7287163,
+      "source_bytes": 7287123,
+      "target_bytes": 7287123,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_NagantM1877",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7633464,
-      "target_bytes": 7633464,
+      "source_bytes": 7633519,
+      "target_bytes": 7633519,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_PK1Derringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6810171,
-      "target_bytes": 6810171,
+      "source_bytes": 6810329,
+      "target_bytes": 6810329,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_QuadrupleTap",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6790031,
-      "target_bytes": 6790031,
+      "source_bytes": 6790564,
+      "target_bytes": 6790564,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RollingBlock1867Pistol",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2072109,
-      "target_bytes": 2072109,
+      "source_bytes": 2072190,
+      "target_bytes": 2072190,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RollingBlockCreedmoor",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 340257,
-      "target_bytes": 340257,
+      "source_bytes": 340336,
+      "target_bytes": 340336,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RollingBlockRifle8x50",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 346641,
-      "target_bytes": 346641,
+      "source_bytes": 346721,
+      "target_bytes": 346721,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_S9RDerringer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6840038,
-      "target_bytes": 6840038,
+      "source_bytes": 6840065,
+      "target_bytes": 6840065,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_SharpsPepperbox",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6916158,
-      "target_bytes": 6916158,
+      "source_bytes": 6916379,
+      "target_bytes": 6916379,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_ThrowbackSingleShotgun_12Gauge",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 353878,
-      "target_bytes": 353878,
+      "source_bytes": 353919,
+      "target_bytes": 353919,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_ThrowbackSingleShotgun_20Gauge",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 353260,
-      "target_bytes": 353260,
+      "source_bytes": 353370,
+      "target_bytes": 353370,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Trapdoor1884",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 11145877,
-      "target_bytes": 11145877,
+      "source_bytes": 11145871,
+      "target_bytes": 11145871,
       "payload_bytes": 0
     },
     {
@@ -8183,9 +8183,9 @@
       "name": "footlong.base_CertificationRange",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 28228766,
-      "target_bytes": 28260238,
-      "payload_bytes": 1885575
+      "source_bytes": 28228682,
+      "target_bytes": 28260032,
+      "payload_bytes": 1884987
     },
     {
       "name": "footlong.base_ChallengesRange",
@@ -8223,9 +8223,9 @@
       "name": "footlong.base_Hub",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 34606845,
-      "target_bytes": 37181360,
-      "payload_bytes": 12503389
+      "source_bytes": 34606648,
+      "target_bytes": 37181532,
+      "payload_bytes": 12503371
     },
     {
       "name": "footlong.base_ProcGenDummyLightProbes",
