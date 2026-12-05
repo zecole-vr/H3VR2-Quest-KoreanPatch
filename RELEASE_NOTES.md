@@ -1,9 +1,15 @@
-# H3VR2 Quest 한국어 패치 v0.5.9
+# H3VR2 Quest 한국어 패치 v0.6.0
 
 > **설치는 [ZECOLE VR 런처](https://github.com/zecole-vr/zecole-launcher/releases/latest/download/ZECOLE_Launcher.exe)로 하세요.** 런처에서 이 게임을 고르고 **한글패치 설치**를 누르면 됩니다. 업데이트 알림과 **원본 복구**도 런처에서 합니다. 아래 첨부 파일은 런처가 자동으로 받으므로 따로 받지 않으셔도 됩니다.
 
-- 지원 게임: Meta Quest 단독판 **20261203O / 200578**, 지원 기기 Quest 3 / Quest 3S (실기 검증은 Quest 3).
+- 지원 게임: Meta Quest 단독판 **20261204F / 200584**, 지원 기기 Quest 3 / Quest 3S (실기 검증은 Quest 3).
 - 설치 도구: ZECOLE VR 런처
+
+## 0.6.0 변경 사항
+
+- **새 게임 버전 지원:** 게임 업데이트(20261204F / 200584)에 맞췄습니다. 0.5.9의 번역을 새 게임 데이터로 모두 옮겼습니다.
+- **게임을 업데이트했다면 다시 설치해 주세요:** 게임 업데이트가 게임 데이터를 새 원본으로 바꾸기 때문에 이전 한글패치가 사라집니다. 런처에서 ‘한글패치 설치’를 누르면 됩니다.
+- **새 문구:** 이번 업데이트로 허브에 생긴 적 재생성 표시(Repopulation)를 ‘재생성’으로 번역했습니다.
 
 ## 0.5.9 변경 사항
 
@@ -144,6 +150,7 @@ ADB가 없으면 최초에 Google 약관 동의 후 공식 Platform Tools를 준
 
 출처·권리·폰트·라이브러리 고지: 저장소의 `THIRD_PARTY_NOTICES.md`.
 제작자: 제콜 (ZECOLE) · https://www.youtube.com/@zecole
+
 
 
 

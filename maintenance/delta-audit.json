@@ -1,7 +1,7 @@
 {
-  "source_bytes": 2781254480,
-  "target_bytes": 2823114638,
-  "payload_bytes": 96882020,
+  "source_bytes": 2781260840,
+  "target_bytes": 2823122307,
+  "payload_bytes": 96878822,
   "sections": [
     {
       "name": "manifest",
@@ -15,9 +15,9 @@
       "name": "footlong.base",
       "type": "UABP",
       "operation": "bsdiff",
-      "source_bytes": 43002998,
-      "target_bytes": 43038457,
-      "payload_bytes": 6499755
+      "source_bytes": 43001920,
+      "target_bytes": 43038690,
+      "payload_bytes": 6499680
     },
     {
       "name": "footlong.base_Allies",
@@ -447,72 +447,72 @@
       "name": "footlong.base_WeenieBot_Ammo",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1417637,
-      "target_bytes": 1417637,
+      "source_bytes": 1417615,
+      "target_bytes": 1417615,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Detonator",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1375031,
-      "target_bytes": 1375031,
+      "source_bytes": 1375140,
+      "target_bytes": 1375140,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Healer",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 40786,
-      "target_bytes": 40786,
+      "source_bytes": 40842,
+      "target_bytes": 40842,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Juicer_All",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1590725,
-      "target_bytes": 1590725,
+      "source_bytes": 1590650,
+      "target_bytes": 1590650,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Meathack",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1377264,
-      "target_bytes": 1377264,
+      "source_bytes": 1377330,
+      "target_bytes": 1377330,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Sec",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1201264,
-      "target_bytes": 1201264,
+      "source_bytes": 1201567,
+      "target_bytes": 1201567,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Shield",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1234562,
-      "target_bytes": 1234562,
+      "source_bytes": 1234336,
+      "target_bytes": 1234336,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Shrieker",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1260204,
-      "target_bytes": 1260204,
+      "source_bytes": 1260252,
+      "target_bytes": 1260252,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_WeenieBot_Tesla",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1203099,
-      "target_bytes": 1203099,
+      "source_bytes": 1203128,
+      "target_bytes": 1203128,
       "payload_bytes": 0
     },
     {
@@ -6055,8 +6055,8 @@
       "name": "footlong.base_InfectedExplosive",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2209889,
-      "target_bytes": 2209889,
+      "source_bytes": 2209890,
+      "target_bytes": 2209890,
       "payload_bytes": 0
     },
     {
@@ -6079,16 +6079,16 @@
       "name": "footlong.base_InfectedThin",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3437323,
-      "target_bytes": 3437323,
+      "source_bytes": 3437325,
+      "target_bytes": 3437325,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Normal",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 46250,
-      "target_bytes": 46250,
+      "source_bytes": 46252,
+      "target_bytes": 46252,
       "payload_bytes": 0
     },
     {
@@ -6135,8 +6135,8 @@
       "name": "footlong.base_SosigBackpack_PositivePressureAirTank",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3897913,
-      "target_bytes": 3897913,
+      "source_bytes": 3897974,
+      "target_bytes": 3897974,
       "payload_bytes": 0
     },
     {
@@ -6879,24 +6879,24 @@
       "name": "footlong.base_SosigGun_Deagle_Suppressed",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 447686,
-      "target_bytes": 447686,
+      "source_bytes": 447685,
+      "target_bytes": 447685,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_SosigGun_M9",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 627851,
-      "target_bytes": 627851,
+      "source_bytes": 627849,
+      "target_bytes": 627849,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_SosigGun_M9_Suppressed",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 485006,
-      "target_bytes": 485006,
+      "source_bytes": 485007,
+      "target_bytes": 485007,
       "payload_bytes": 0
     },
     {
@@ -6919,16 +6919,16 @@
       "name": "footlong.base_SosigGun_M1014",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 424609,
-      "target_bytes": 424609,
+      "source_bytes": 424606,
+      "target_bytes": 424606,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_SosigGun_M1014_Suppressed",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 396028,
-      "target_bytes": 396028,
+      "source_bytes": 396025,
+      "target_bytes": 396025,
       "payload_bytes": 0
     },
     {
@@ -6975,8 +6975,8 @@
       "name": "footlong.base_SosigGun_R40DS",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 557447,
-      "target_bytes": 557447,
+      "source_bytes": 557446,
+      "target_bytes": 557446,
       "payload_bytes": 0
     },
     {
@@ -6991,16 +6991,16 @@
       "name": "footlong.base_SosigGun_R700",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 372368,
-      "target_bytes": 372368,
+      "source_bytes": 372367,
+      "target_bytes": 372367,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_SosigGun_R700_Suppressed",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 390438,
-      "target_bytes": 390438,
+      "source_bytes": 390437,
+      "target_bytes": 390437,
       "payload_bytes": 0
     },
     {
@@ -7119,9 +7119,9 @@
       "name": "footlong.base_ATM_Infected",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 25818,
-      "target_bytes": 26061,
-      "payload_bytes": 11108
+      "source_bytes": 25814,
+      "target_bytes": 26057,
+      "payload_bytes": 11109
     },
     {
       "name": "footlong.base_TippyTerminal",
@@ -7135,9 +7135,9 @@
       "name": "footlong.base_TippyTerminal_Infected",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 51299,
-      "target_bytes": 51682,
-      "payload_bytes": 13697
+      "source_bytes": 51295,
+      "target_bytes": 51679,
+      "payload_bytes": 13693
     },
     {
       "name": "footlong.base_VendO",
@@ -8183,17 +8183,17 @@
       "name": "footlong.base_CertificationRange",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 28228682,
+      "source_bytes": 28228681,
       "target_bytes": 28260032,
-      "payload_bytes": 1884987
+      "payload_bytes": 1884929
     },
     {
       "name": "footlong.base_ChallengesRange",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 1339830,
-      "target_bytes": 1345749,
-      "payload_bytes": 214311
+      "source_bytes": 1339831,
+      "target_bytes": 1345750,
+      "payload_bytes": 214378
     },
     {
       "name": "footlong.base_ChallengesRangeLarge",
@@ -8201,31 +8201,31 @@
       "operation": "bsdiff",
       "source_bytes": 16319637,
       "target_bytes": 16378610,
-      "payload_bytes": 2080699
+      "payload_bytes": 2080390
     },
     {
       "name": "footlong.base_Facility",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 288224,
-      "target_bytes": 291041,
-      "payload_bytes": 89355
+      "source_bytes": 288289,
+      "target_bytes": 291065,
+      "payload_bytes": 89506
     },
     {
       "name": "footlong.base_FacilityScoreboard",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 366507,
+      "source_bytes": 366508,
       "target_bytes": 370913,
-      "payload_bytes": 114745
+      "payload_bytes": 114722
     },
     {
       "name": "footlong.base_Hub",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 34606648,
-      "target_bytes": 37181532,
-      "payload_bytes": 12503371
+      "source_bytes": 34607666,
+      "target_bytes": 37182333,
+      "payload_bytes": 12501140
     },
     {
       "name": "footlong.base_ProcGenDummyLightProbes",
@@ -8239,9 +8239,9 @@
       "name": "footlong.base_ProvingGrounds",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 10539146,
+      "source_bytes": 10539145,
       "target_bytes": 10555348,
-      "payload_bytes": 919049
+      "payload_bytes": 919090
     },
     {
       "name": "footlong.base_Sandbox_Duney",
@@ -8255,9 +8255,9 @@
       "name": "footlong.base_Sandbox_Hangar",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 30597195,
-      "target_bytes": 30633079,
-      "payload_bytes": 2612583
+      "source_bytes": 30597196,
+      "target_bytes": 30633081,
+      "payload_bytes": 2612575
     },
     {
       "name": "footlong.base_Sandbox_IndoorRange",
@@ -8265,7 +8265,7 @@
       "operation": "bsdiff",
       "source_bytes": 1877687,
       "target_bytes": 1881331,
-      "payload_bytes": 348955
+      "payload_bytes": 348943
     },
     {
       "name": "footlong.base_Sandbox_SniperRange",
@@ -8273,23 +8273,23 @@
       "operation": "bsdiff",
       "source_bytes": 4618965,
       "target_bytes": 4631080,
-      "payload_bytes": 642512
+      "payload_bytes": 642525
     },
     {
       "name": "footlong.base_SceneDef_Sandbox_DevScene",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 18168693,
+      "source_bytes": 18168694,
       "target_bytes": 18197370,
-      "payload_bytes": 2466456
+      "payload_bytes": 2466497
     },
     {
       "name": "footlong.base_StartScreen",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 728948,
-      "target_bytes": 978404,
-      "payload_bytes": 393787
+      "source_bytes": 728949,
+      "target_bytes": 978406,
+      "payload_bytes": 393696
     },
     {
       "name": "footlong.base_ScopeReticle_ACOG_Chevron_556",
@@ -8583,8 +8583,8 @@
       "name": "footlong.base_Explosion_Gas",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 522233,
-      "target_bytes": 522233,
+      "source_bytes": 522269,
+      "target_bytes": 522269,
       "payload_bytes": 0
     },
     {
@@ -8991,17 +8991,17 @@
       "name": "footlong.base_Room_Bunker_GiantSpawn",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 2356813,
-      "target_bytes": 2708628,
-      "payload_bytes": 1207730
+      "source_bytes": 2356754,
+      "target_bytes": 2708682,
+      "payload_bytes": 1207905
     },
     {
       "name": "footlong.base_Room_Bunker_GiantSpawnInfected",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 1721564,
-      "target_bytes": 1716543,
-      "payload_bytes": 259452
+      "source_bytes": 1721190,
+      "target_bytes": 1716338,
+      "payload_bytes": 258863
     },
     {
       "name": "footlong.base_Room_Bunker_HallBreak_Botanical_111_A",
@@ -10439,8 +10439,8 @@
       "name": "footlong.base_dedup_51c2339a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 14484709,
-      "target_bytes": 14484709,
+      "source_bytes": 14484856,
+      "target_bytes": 14484856,
       "payload_bytes": 0
     },
     {
@@ -10855,8 +10855,8 @@
       "name": "footlong.base_dedup_1e0bba93",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1468403,
-      "target_bytes": 1468403,
+      "source_bytes": 1468442,
+      "target_bytes": 1468442,
       "payload_bytes": 0
     },
     {
@@ -11023,8 +11023,8 @@
       "name": "footlong.base_dedup_eb05c017",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1776208,
-      "target_bytes": 1776208,
+      "source_bytes": 1776227,
+      "target_bytes": 1776227,
       "payload_bytes": 0
     },
     {
@@ -11135,16 +11135,16 @@
       "name": "footlong.base_dedup_bfc57a9f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1641930,
-      "target_bytes": 1641930,
+      "source_bytes": 1641954,
+      "target_bytes": 1641954,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_473f36fc",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5639800,
-      "target_bytes": 5639800,
+      "source_bytes": 5639726,
+      "target_bytes": 5639726,
       "payload_bytes": 0
     },
     {
@@ -11159,24 +11159,24 @@
       "name": "footlong.base_dedup_13e37c89",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 402347,
-      "target_bytes": 402347,
+      "source_bytes": 402401,
+      "target_bytes": 402401,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_612e55b2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 732330,
-      "target_bytes": 732330,
+      "source_bytes": 732322,
+      "target_bytes": 732322,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_88417c2b",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 436927,
-      "target_bytes": 436927,
+      "source_bytes": 436953,
+      "target_bytes": 436953,
       "payload_bytes": 0
     },
     {
@@ -11191,16 +11191,16 @@
       "name": "footlong.base_dedup_d717971f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1637797,
-      "target_bytes": 1637797,
+      "source_bytes": 1637867,
+      "target_bytes": 1637867,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_068bd601",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1649533,
-      "target_bytes": 1649533,
+      "source_bytes": 1649555,
+      "target_bytes": 1649555,
       "payload_bytes": 0
     },
     {
@@ -11215,8 +11215,8 @@
       "name": "footlong.base_dedup_578da21c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1642963,
-      "target_bytes": 1642963,
+      "source_bytes": 1643022,
+      "target_bytes": 1643022,
       "payload_bytes": 0
     },
     {
@@ -11247,16 +11247,16 @@
       "name": "footlong.base_dedup_0258244e",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1727144,
-      "target_bytes": 1727144,
+      "source_bytes": 1727205,
+      "target_bytes": 1727205,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_b4f9dede",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1566967,
-      "target_bytes": 1566967,
+      "source_bytes": 1567013,
+      "target_bytes": 1567013,
       "payload_bytes": 0
     },
     {
@@ -11327,24 +11327,24 @@
       "name": "footlong.base_dedup_55b4de7a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1491201,
-      "target_bytes": 1491201,
+      "source_bytes": 1491270,
+      "target_bytes": 1491270,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_b3e9fc94",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1485404,
-      "target_bytes": 1485404,
+      "source_bytes": 1485426,
+      "target_bytes": 1485426,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_6f25e657",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1475007,
-      "target_bytes": 1475007,
+      "source_bytes": 1475056,
+      "target_bytes": 1475056,
       "payload_bytes": 0
     },
     {
@@ -11359,8 +11359,8 @@
       "name": "footlong.base_dedup_4ac6360d",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1558604,
-      "target_bytes": 1558604,
+      "source_bytes": 1558696,
+      "target_bytes": 1558696,
       "payload_bytes": 0
     },
     {
@@ -11375,8 +11375,8 @@
       "name": "footlong.base_dedup_de8cd6c3",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1959228,
-      "target_bytes": 1959228,
+      "source_bytes": 1959206,
+      "target_bytes": 1959206,
       "payload_bytes": 0
     },
     {
@@ -11399,8 +11399,8 @@
       "name": "footlong.base_dedup_a63e8369",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1519391,
-      "target_bytes": 1519391,
+      "source_bytes": 1519402,
+      "target_bytes": 1519402,
       "payload_bytes": 0
     },
     {
@@ -11415,16 +11415,16 @@
       "name": "footlong.base_dedup_c96bc8b6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1628835,
-      "target_bytes": 1628835,
+      "source_bytes": 1628901,
+      "target_bytes": 1628901,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_256d9667",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5768183,
-      "target_bytes": 5768183,
+      "source_bytes": 5768219,
+      "target_bytes": 5768219,
       "payload_bytes": 0
     },
     {
@@ -11455,8 +11455,8 @@
       "name": "footlong.base_dedup_50124bc5",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 403611,
-      "target_bytes": 403611,
+      "source_bytes": 403637,
+      "target_bytes": 403637,
       "payload_bytes": 0
     },
     {
@@ -11471,48 +11471,48 @@
       "name": "footlong.base_dedup_fc4d03ad",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1238102,
-      "target_bytes": 1238102,
+      "source_bytes": 1238145,
+      "target_bytes": 1238145,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_faa31059",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1441537,
-      "target_bytes": 1441537,
+      "source_bytes": 1441522,
+      "target_bytes": 1441522,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_bc3a3f19",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 719338,
-      "target_bytes": 719338,
+      "source_bytes": 719382,
+      "target_bytes": 719382,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_e33b8b02",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1323080,
-      "target_bytes": 1323080,
+      "source_bytes": 1323097,
+      "target_bytes": 1323097,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_f40b3ff6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 105967,
-      "target_bytes": 105967,
+      "source_bytes": 105999,
+      "target_bytes": 105999,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_a3bb0fdb",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1839817,
-      "target_bytes": 1839817,
+      "source_bytes": 1839806,
+      "target_bytes": 1839806,
       "payload_bytes": 0
     },
     {
@@ -11575,8 +11575,8 @@
       "name": "footlong.base_dedup_8e767c88",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1793190,
-      "target_bytes": 1793190,
+      "source_bytes": 1793216,
+      "target_bytes": 1793216,
       "payload_bytes": 0
     },
     {
@@ -11639,8 +11639,8 @@
       "name": "footlong.base_dedup_9f649f50",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 16405740,
-      "target_bytes": 16405740,
+      "source_bytes": 16406407,
+      "target_bytes": 16406407,
       "payload_bytes": 0
     },
     {
@@ -11663,24 +11663,24 @@
       "name": "footlong.base_dedup_cc8432a6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6313895,
-      "target_bytes": 6313895,
+      "source_bytes": 6313974,
+      "target_bytes": 6313974,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_1d8ac2ad",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6164141,
-      "target_bytes": 6164141,
+      "source_bytes": 6164127,
+      "target_bytes": 6164127,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_1c2ef682",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6677861,
-      "target_bytes": 6677861,
+      "source_bytes": 6677890,
+      "target_bytes": 6677890,
       "payload_bytes": 0
     },
     {
@@ -11711,8 +11711,8 @@
       "name": "footlong.base_dedup_2101eb46",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6427210,
-      "target_bytes": 6427210,
+      "source_bytes": 6427353,
+      "target_bytes": 6427353,
       "payload_bytes": 0
     },
     {
@@ -11767,8 +11767,8 @@
       "name": "footlong.base_dedup_25a6e255",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 18986532,
-      "target_bytes": 18986532,
+      "source_bytes": 18986553,
+      "target_bytes": 18986553,
       "payload_bytes": 0
     },
     {
@@ -11791,16 +11791,16 @@
       "name": "footlong.base_dedup_588d4fac",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 8403017,
-      "target_bytes": 8403017,
+      "source_bytes": 8403019,
+      "target_bytes": 8403019,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_117066c3",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 503245,
-      "target_bytes": 503245,
+      "source_bytes": 503284,
+      "target_bytes": 503284,
       "payload_bytes": 0
     },
     {
@@ -11823,8 +11823,8 @@
       "name": "footlong.base_dedup_d3e35e50",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 461660,
-      "target_bytes": 461660,
+      "source_bytes": 461697,
+      "target_bytes": 461697,
       "payload_bytes": 0
     },
     {
@@ -11855,24 +11855,24 @@
       "name": "footlong.base_dedup_1f21acef",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2629824,
-      "target_bytes": 2629824,
+      "source_bytes": 2629892,
+      "target_bytes": 2629892,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_73ca557e",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6789675,
-      "target_bytes": 6789675,
+      "source_bytes": 6789745,
+      "target_bytes": 6789745,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_5d0b8407",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7296376,
-      "target_bytes": 7296376,
+      "source_bytes": 7296420,
+      "target_bytes": 7296420,
       "payload_bytes": 0
     },
     {
@@ -11887,8 +11887,8 @@
       "name": "footlong.base_dedup_95ffac7f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1645236,
-      "target_bytes": 1645236,
+      "source_bytes": 1645288,
+      "target_bytes": 1645288,
       "payload_bytes": 0
     },
     {
@@ -11927,24 +11927,24 @@
       "name": "footlong.base_dedup_c0b18924",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5806526,
-      "target_bytes": 5806526,
+      "source_bytes": 5806577,
+      "target_bytes": 5806577,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_ab236a20",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 432497,
-      "target_bytes": 432497,
+      "source_bytes": 432539,
+      "target_bytes": 432539,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_7a2a2c58",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1530202,
-      "target_bytes": 1530202,
+      "source_bytes": 1530226,
+      "target_bytes": 1530226,
       "payload_bytes": 0
     },
     {
@@ -12015,16 +12015,16 @@
       "name": "footlong.base_dedup_3ff22e64",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6587519,
-      "target_bytes": 6587519,
+      "source_bytes": 6587632,
+      "target_bytes": 6587632,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_a7ecb119",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 14704970,
-      "target_bytes": 14704970,
+      "source_bytes": 14704937,
+      "target_bytes": 14704937,
       "payload_bytes": 0
     },
     {
@@ -12039,16 +12039,16 @@
       "name": "footlong.base_dedup_30083b05",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 403778,
-      "target_bytes": 403778,
+      "source_bytes": 403809,
+      "target_bytes": 403809,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_5a94aad2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 11849899,
-      "target_bytes": 11849899,
+      "source_bytes": 11850088,
+      "target_bytes": 11850088,
       "payload_bytes": 0
     },
     {
@@ -12127,8 +12127,8 @@
       "name": "footlong.base_dedup_6d160186",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 321741,
-      "target_bytes": 321741,
+      "source_bytes": 321775,
+      "target_bytes": 321775,
       "payload_bytes": 0
     },
     {
@@ -12535,32 +12535,32 @@
       "name": "footlong.base_dedup_a94ddd89",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 4408397,
-      "target_bytes": 4408397,
+      "source_bytes": 4408408,
+      "target_bytes": 4408408,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_951721b9",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1640854,
-      "target_bytes": 1640854,
+      "source_bytes": 1640833,
+      "target_bytes": 1640833,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_90f81ad6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 698488,
-      "target_bytes": 698488,
+      "source_bytes": 698507,
+      "target_bytes": 698507,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_f11dcc9d",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5862987,
-      "target_bytes": 5862987,
+      "source_bytes": 5863038,
+      "target_bytes": 5863038,
       "payload_bytes": 0
     },
     {
@@ -12919,9 +12919,9 @@
       "name": "footlong.base_dedup_cf5d1911",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 6355621,
-      "target_bytes": 6814030,
-      "payload_bytes": 6588286
+      "source_bytes": 6355659,
+      "target_bytes": 6814038,
+      "payload_bytes": 6588077
     },
     {
       "name": "footlong.base_dedup_3ac46251",
@@ -12967,8 +12967,8 @@
       "name": "footlong.base_dedup_89689476",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1082468,
-      "target_bytes": 1082468,
+      "source_bytes": 1082603,
+      "target_bytes": 1082603,
       "payload_bytes": 0
     },
     {
@@ -12983,16 +12983,16 @@
       "name": "footlong.base_dedup_52f260cd",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3644,
-      "target_bytes": 3644,
+      "source_bytes": 3682,
+      "target_bytes": 3682,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_5d1d8d26",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3457,
-      "target_bytes": 3457,
+      "source_bytes": 3494,
+      "target_bytes": 3494,
       "payload_bytes": 0
     },
     {
@@ -13343,8 +13343,8 @@
       "name": "footlong.base_dedup_60474b77",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 322042,
-      "target_bytes": 322042,
+      "source_bytes": 322078,
+      "target_bytes": 322078,
       "payload_bytes": 0
     },
     {
@@ -13359,8 +13359,8 @@
       "name": "footlong.base_dedup_b536f2d6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1587699,
-      "target_bytes": 1587699,
+      "source_bytes": 1587756,
+      "target_bytes": 1587756,
       "payload_bytes": 0
     },
     {
@@ -13375,8 +13375,8 @@
       "name": "footlong.base_dedup_27f3cc81",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1996022,
-      "target_bytes": 1996022,
+      "source_bytes": 1996009,
+      "target_bytes": 1996009,
       "payload_bytes": 0
     },
     {
@@ -13391,16 +13391,16 @@
       "name": "footlong.base_dedup_64847b3c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 411433,
-      "target_bytes": 411433,
+      "source_bytes": 411469,
+      "target_bytes": 411469,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_965462e2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 107845,
-      "target_bytes": 107845,
+      "source_bytes": 107884,
+      "target_bytes": 107884,
       "payload_bytes": 0
     },
     {
@@ -13415,16 +13415,16 @@
       "name": "footlong.base_dedup_3cf921cf",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1796035,
-      "target_bytes": 1796035,
+      "source_bytes": 1796157,
+      "target_bytes": 1796157,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_265664e2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 797478,
-      "target_bytes": 797478,
+      "source_bytes": 797504,
+      "target_bytes": 797504,
       "payload_bytes": 0
     },
     {
@@ -13439,32 +13439,32 @@
       "name": "footlong.base_dedup_f2f2ac1c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1810052,
-      "target_bytes": 1810052,
+      "source_bytes": 1810086,
+      "target_bytes": 1810086,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_24da9160",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1436073,
-      "target_bytes": 1436073,
+      "source_bytes": 1436105,
+      "target_bytes": 1436105,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_f2739e1f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 408553,
-      "target_bytes": 408553,
+      "source_bytes": 408622,
+      "target_bytes": 408622,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_ebaa8a0d",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1826904,
-      "target_bytes": 1826904,
+      "source_bytes": 1826834,
+      "target_bytes": 1826834,
       "payload_bytes": 0
     },
     {
@@ -13479,8 +13479,8 @@
       "name": "footlong.base_dedup_b6705aa3",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 121213,
-      "target_bytes": 121213,
+      "source_bytes": 121245,
+      "target_bytes": 121245,
       "payload_bytes": 0
     },
     {
@@ -13495,24 +13495,24 @@
       "name": "footlong.base_dedup_642bf8d6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 420846,
-      "target_bytes": 420846,
+      "source_bytes": 420876,
+      "target_bytes": 420876,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_5bad3781",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 483072,
-      "target_bytes": 483072,
+      "source_bytes": 483064,
+      "target_bytes": 483064,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_4dcc0b3c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1836957,
-      "target_bytes": 1836957,
+      "source_bytes": 1836864,
+      "target_bytes": 1836864,
       "payload_bytes": 0
     },
     {
@@ -13527,40 +13527,40 @@
       "name": "footlong.base_dedup_a3f3bcae",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 382300,
-      "target_bytes": 382300,
+      "source_bytes": 382340,
+      "target_bytes": 382340,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_84f6a3d9",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 410378,
-      "target_bytes": 410378,
+      "source_bytes": 410412,
+      "target_bytes": 410412,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_3143f21c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 118559,
-      "target_bytes": 118559,
+      "source_bytes": 118603,
+      "target_bytes": 118603,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_b19ed8e6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 501498,
-      "target_bytes": 501498,
+      "source_bytes": 501550,
+      "target_bytes": 501550,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_6d0bec22",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 108510,
-      "target_bytes": 108510,
+      "source_bytes": 108544,
+      "target_bytes": 108544,
       "payload_bytes": 0
     },
     {
@@ -13575,192 +13575,192 @@
       "name": "footlong.base_dedup_2b90d136",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1627882,
-      "target_bytes": 1627882,
+      "source_bytes": 1627954,
+      "target_bytes": 1627954,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_f2f49f6a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 108749,
-      "target_bytes": 108749,
+      "source_bytes": 108781,
+      "target_bytes": 108781,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_561b626b",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 106565,
-      "target_bytes": 106565,
+      "source_bytes": 106598,
+      "target_bytes": 106598,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_586073d5",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 404133,
-      "target_bytes": 404133,
+      "source_bytes": 404160,
+      "target_bytes": 404160,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_f6ed6e86",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 105881,
-      "target_bytes": 105881,
+      "source_bytes": 105918,
+      "target_bytes": 105918,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_ee0154f6",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 347676,
-      "target_bytes": 347676,
+      "source_bytes": 347710,
+      "target_bytes": 347710,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_4f605944",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1993422,
-      "target_bytes": 1993422,
+      "source_bytes": 1993474,
+      "target_bytes": 1993474,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_5737b07d",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1644859,
-      "target_bytes": 1644859,
+      "source_bytes": 1644852,
+      "target_bytes": 1644852,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_53f52880",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1546895,
-      "target_bytes": 1546895,
+      "source_bytes": 1546929,
+      "target_bytes": 1546929,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_ee9e5629",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1858819,
-      "target_bytes": 1858819,
+      "source_bytes": 1858876,
+      "target_bytes": 1858876,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_872fa852",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 515781,
-      "target_bytes": 515781,
+      "source_bytes": 515819,
+      "target_bytes": 515819,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_7087f3ab",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 402618,
-      "target_bytes": 402618,
+      "source_bytes": 402647,
+      "target_bytes": 402647,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_690b49ac",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 118596,
-      "target_bytes": 118596,
+      "source_bytes": 118629,
+      "target_bytes": 118629,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_be163916",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 115824,
-      "target_bytes": 115824,
+      "source_bytes": 115849,
+      "target_bytes": 115849,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_dd6ebb0a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1898549,
-      "target_bytes": 1898549,
+      "source_bytes": 1898570,
+      "target_bytes": 1898570,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_d56052c0",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 398047,
-      "target_bytes": 398047,
+      "source_bytes": 398096,
+      "target_bytes": 398096,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_da90e001",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1481713,
-      "target_bytes": 1481713,
+      "source_bytes": 1481741,
+      "target_bytes": 1481741,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_48bbdf7a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1046976,
-      "target_bytes": 1046976,
+      "source_bytes": 1047010,
+      "target_bytes": 1047010,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_77a7503b",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1500583,
-      "target_bytes": 1500583,
+      "source_bytes": 1500594,
+      "target_bytes": 1500594,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_794010df",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 100583,
-      "target_bytes": 100583,
+      "source_bytes": 100624,
+      "target_bytes": 100624,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_aaedcd5a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1438044,
-      "target_bytes": 1438044,
+      "source_bytes": 1438092,
+      "target_bytes": 1438092,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_c97b856a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1887011,
-      "target_bytes": 1887011,
+      "source_bytes": 1887038,
+      "target_bytes": 1887038,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_e155ce34",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1503945,
-      "target_bytes": 1503945,
+      "source_bytes": 1503987,
+      "target_bytes": 1503987,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_7bc153a8",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1586395,
-      "target_bytes": 1586395,
+      "source_bytes": 1586471,
+      "target_bytes": 1586471,
       "payload_bytes": 0
     },
     {
@@ -13775,24 +13775,24 @@
       "name": "footlong.base_dedup_da2b72cc",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 92088,
-      "target_bytes": 92088,
+      "source_bytes": 92129,
+      "target_bytes": 92129,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_7134ac5f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1740053,
-      "target_bytes": 1740053,
+      "source_bytes": 1740239,
+      "target_bytes": 1740239,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_7907559c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2045304,
-      "target_bytes": 2045304,
+      "source_bytes": 2045403,
+      "target_bytes": 2045403,
       "payload_bytes": 0
     },
     {
@@ -13927,8 +13927,8 @@
       "name": "footlong.base_dedup_d31ce45b",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 4458786,
-      "target_bytes": 4458786,
+      "source_bytes": 4458827,
+      "target_bytes": 4458827,
       "payload_bytes": 0
     },
     {
@@ -13943,16 +13943,16 @@
       "name": "footlong.base_dedup_c60b6449",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 4485459,
-      "target_bytes": 4485459,
+      "source_bytes": 4485526,
+      "target_bytes": 4485526,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_3f39e888",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3695290,
-      "target_bytes": 3695290,
+      "source_bytes": 3695298,
+      "target_bytes": 3695298,
       "payload_bytes": 0
     },
     {
@@ -14087,8 +14087,8 @@
       "name": "footlong.base_dedup_07c6411a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3447,
-      "target_bytes": 3447,
+      "source_bytes": 3484,
+      "target_bytes": 3484,
       "payload_bytes": 0
     },
     {
@@ -14103,8 +14103,8 @@
       "name": "footlong.base_dedup_ac9626ac",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3564,
-      "target_bytes": 3564,
+      "source_bytes": 3602,
+      "target_bytes": 3602,
       "payload_bytes": 0
     },
     {
@@ -14159,24 +14159,24 @@
       "name": "footlong.base_dedup_16f861f2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1189480,
-      "target_bytes": 1189480,
+      "source_bytes": 1189520,
+      "target_bytes": 1189520,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_326d8c5c",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1089384,
-      "target_bytes": 1089384,
+      "source_bytes": 1089407,
+      "target_bytes": 1089407,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_3fad91fc",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1213224,
-      "target_bytes": 1213224,
+      "source_bytes": 1213267,
+      "target_bytes": 1213267,
       "payload_bytes": 0
     },
     {
@@ -14191,8 +14191,8 @@
       "name": "footlong.base_dedup_05fbe902",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1114021,
-      "target_bytes": 1114021,
+      "source_bytes": 1114058,
+      "target_bytes": 1114058,
       "payload_bytes": 0
     },
     {
@@ -14207,32 +14207,32 @@
       "name": "footlong.base_dedup_132686b4",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1176524,
-      "target_bytes": 1176524,
+      "source_bytes": 1176578,
+      "target_bytes": 1176578,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_f38511f7",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1087390,
-      "target_bytes": 1087390,
+      "source_bytes": 1087432,
+      "target_bytes": 1087432,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_89ae6e34",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1197922,
-      "target_bytes": 1197922,
+      "source_bytes": 1197964,
+      "target_bytes": 1197964,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_7945e232",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1174638,
-      "target_bytes": 1174638,
+      "source_bytes": 1174654,
+      "target_bytes": 1174654,
       "payload_bytes": 0
     },
     {
@@ -14247,32 +14247,32 @@
       "name": "footlong.base_dedup_70ec3972",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1225572,
-      "target_bytes": 1225572,
+      "source_bytes": 1225601,
+      "target_bytes": 1225601,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_74255aae",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1215319,
-      "target_bytes": 1215319,
+      "source_bytes": 1215373,
+      "target_bytes": 1215373,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_b4b61a6e",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1199532,
-      "target_bytes": 1199532,
+      "source_bytes": 1199551,
+      "target_bytes": 1199551,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_851ae555",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1032994,
-      "target_bytes": 1032994,
+      "source_bytes": 1033021,
+      "target_bytes": 1033021,
       "payload_bytes": 0
     },
     {
@@ -14287,32 +14287,32 @@
       "name": "footlong.base_dedup_7962a3c2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1195417,
-      "target_bytes": 1195417,
+      "source_bytes": 1195445,
+      "target_bytes": 1195445,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_a38a2226",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1179542,
-      "target_bytes": 1179542,
+      "source_bytes": 1179585,
+      "target_bytes": 1179585,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_5729b4ec",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1204413,
-      "target_bytes": 1204413,
+      "source_bytes": 1204463,
+      "target_bytes": 1204463,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_53c13fe2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1209901,
-      "target_bytes": 1209901,
+      "source_bytes": 1209925,
+      "target_bytes": 1209925,
       "payload_bytes": 0
     },
     {
@@ -14471,16 +14471,16 @@
       "name": "footlong.base_dedup_42d6c9e8",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 555573,
-      "target_bytes": 555573,
+      "source_bytes": 555614,
+      "target_bytes": 555614,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_c9f1ab2f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3543,
-      "target_bytes": 3543,
+      "source_bytes": 3580,
+      "target_bytes": 3580,
       "payload_bytes": 0
     },
     {
@@ -14535,8 +14535,8 @@
       "name": "footlong.base_dedup_18219e9f",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 466032,
-      "target_bytes": 466032,
+      "source_bytes": 466060,
+      "target_bytes": 466060,
       "payload_bytes": 0
     },
     {
@@ -14551,16 +14551,16 @@
       "name": "footlong.base_dedup_67bc99f7",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2866933,
-      "target_bytes": 2866933,
+      "source_bytes": 2866954,
+      "target_bytes": 2866954,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_a1ae72a5",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 570015,
-      "target_bytes": 570015,
+      "source_bytes": 570049,
+      "target_bytes": 570049,
       "payload_bytes": 0
     },
     {
@@ -14575,8 +14575,8 @@
       "name": "footlong.base_dedup_ef2a96ee",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1225188,
-      "target_bytes": 1225188,
+      "source_bytes": 1225248,
+      "target_bytes": 1225248,
       "payload_bytes": 0
     },
     {
@@ -14607,8 +14607,8 @@
       "name": "footlong.base_dedup_b342665e",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2138759,
-      "target_bytes": 2138759,
+      "source_bytes": 2138921,
+      "target_bytes": 2138921,
       "payload_bytes": 0
     },
     {
@@ -14743,8 +14743,8 @@
       "name": "footlong.base_dedup_901cde55",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 9056556,
-      "target_bytes": 9056556,
+      "source_bytes": 9056638,
+      "target_bytes": 9056638,
       "payload_bytes": 0
     },
     {
@@ -14775,16 +14775,16 @@
       "name": "footlong.base_dedup_35f3c00e",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6828317,
-      "target_bytes": 6828317,
+      "source_bytes": 6828347,
+      "target_bytes": 6828347,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_930849cd",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2365672,
-      "target_bytes": 2365672,
+      "source_bytes": 2365794,
+      "target_bytes": 2365794,
       "payload_bytes": 0
     },
     {
@@ -14799,8 +14799,8 @@
       "name": "footlong.base_dedup_a85c968d",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1887223,
-      "target_bytes": 1887223,
+      "source_bytes": 1887273,
+      "target_bytes": 1887273,
       "payload_bytes": 0
     },
     {
@@ -14847,16 +14847,16 @@
       "name": "footlong.base_dedup_90c8f658",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 141274,
-      "target_bytes": 141274,
+      "source_bytes": 141329,
+      "target_bytes": 141329,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_dedup_10fee379",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 58119,
-      "target_bytes": 58119,
+      "source_bytes": 58158,
+      "target_bytes": 58158,
       "payload_bytes": 0
     },
     {
@@ -14871,9 +14871,9 @@
       "name": "footlong.base_dedup_180e6334",
       "type": "UABR",
       "operation": "bsdiff",
-      "source_bytes": 17572388,
-      "target_bytes": 20729178,
-      "payload_bytes": 9965943
+      "source_bytes": 17572389,
+      "target_bytes": 20729180,
+      "payload_bytes": 9965865
     },
     {
       "name": "footlong.base_dedup_c74e2892",
@@ -14951,8 +14951,8 @@
       "name": "footlong.base_dedup_b744011a",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3692026,
-      "target_bytes": 3692026,
+      "source_bytes": 3692035,
+      "target_bytes": 3692035,
       "payload_bytes": 0
     },
     {
@@ -14991,8 +14991,8 @@
       "name": "footlong.base_dedup_f8af6c05",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3631122,
-      "target_bytes": 3631122,
+      "source_bytes": 3631155,
+      "target_bytes": 3631155,
       "payload_bytes": 0
     },
     {
@@ -15295,8 +15295,8 @@
       "name": "footlong.base_dedup_33a6b2ad",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5379663,
-      "target_bytes": 5379663,
+      "source_bytes": 5379701,
+      "target_bytes": 5379701,
       "payload_bytes": 0
     },
     {
@@ -15359,8 +15359,8 @@
       "name": "footlong.base_dedup_75012dae",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3405,
-      "target_bytes": 3405,
+      "source_bytes": 3443,
+      "target_bytes": 3443,
       "payload_bytes": 0
     },
     {
@@ -17711,8 +17711,8 @@
       "name": "footlong.base_dedup_60c61b3e",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 4788514,
-      "target_bytes": 4788514,
+      "source_bytes": 4788550,
+      "target_bytes": 4788550,
       "payload_bytes": 0
     },
     {
@@ -21671,8 +21671,8 @@
       "name": "footlong.base_dedup_e1d092db",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3356,
-      "target_bytes": 3356,
+      "source_bytes": 3394,
+      "target_bytes": 3394,
       "payload_bytes": 0
     },
     {

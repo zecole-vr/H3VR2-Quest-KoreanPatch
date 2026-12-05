@@ -8,8 +8,8 @@ Hot Dogs, Horseshoes & Hand Grenades 2(Meta Quest 단독판)의 비공식 한국
 
 | 항목 | 내용 |
 |---|---|
-| 최신 버전 | **0.5.9** · [검증 기록](maintenance/VALIDATION.md) |
-| 지원 게임 | Meta Quest 단독판 20261203O / versionCode 200578 |
+| 최신 버전 | **0.6.0** · [검증 기록](maintenance/VALIDATION.md) |
+| 지원 게임 | Meta Quest 단독판 20261204F / versionCode 200584 |
 | 지원 기기 | Quest 3, Quest 3S (실기 검증은 Quest 3) |
 | 설치 도구 | [ZECOLE VR 런처](https://github.com/zecole-vr/zecole-launcher) (Windows 10/11 x64, WebView2, .NET Framework 4.8) |
 | 필요 여유 공간 | PC 작업 드라이브 7 GiB + 임시 드라이브 0.5 GiB / Quest 3 GiB |
@@ -35,11 +35,11 @@ Hot Dogs, Horseshoes & Hand Grenades 2(Meta Quest 단독판)의 비공식 한국
 - 처음 한 번 USB로 연결한 뒤에는 런처에서 무선으로 연결해 설치할 수도 있습니다.
 - 새 한글패치 버전이 나오면 런처가 **업데이트 있음**으로 알려 주며, 같은 화면에서 설치하면 됩니다.
 
-## 0.5.9 변경 내용
+## 0.6.0 변경 내용
 
-- **새 게임 버전 지원:** 게임 핫픽스(20261203O / 200578)에 맞췄습니다. 0.5.8의 번역을 새 게임 데이터로 모두 옮겼습니다.
+- **새 게임 버전 지원:** 게임 업데이트(20261204F / 200584)에 맞췄습니다. 0.5.9의 번역을 새 게임 데이터로 모두 옮겼습니다.
 - **게임을 업데이트했다면 다시 설치해 주세요:** 게임 업데이트가 게임 데이터를 새 원본으로 바꾸기 때문에 이전 한글패치가 사라집니다. 런처에서 **한글패치 설치**를 누르면 됩니다.
-- **번역 내용:** 이번 게임 핫픽스는 글자 변경 없이 밸런스·조작만 바뀌어, 번역 내용은 0.5.8과 같습니다.
+- **새 문구:** 이번 업데이트로 허브에 생긴 적 재생성 표시(Repopulation)를 ‘재생성’으로 번역했습니다.
 - 이전 버전의 변경 내용은 [릴리스 목록](https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases)에서 볼 수 있습니다.
 
 ## 제거·복구
@@ -58,12 +58,12 @@ Hot Dogs, Horseshoes & Hand Grenades 2(Meta Quest 단독판)의 비공식 한국
 
 ### 백업 위치
 
-- PC 백업·설치 기록·로그: `%LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200578`
-- 기기 원본: `footlong.base.hdog.zecole-original-200578` (원래 게임 데이터 옆)
+- PC 백업·설치 기록·로그: `%LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200584`
+- 기기 원본: `footlong.base.hdog.zecole-original-200584` (원래 게임 데이터 옆)
 
 ### 게임을 업데이트했다면
 
-- 게임이 20261203O로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.5.8 이하)가 사라집니다.
+- 게임이 20261204F로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.5.9 이하)가 사라집니다.
 - 런처에서 **한글패치 설치**로 다시 설치하면 됩니다.
 
 ## 번역 범위와 제한
