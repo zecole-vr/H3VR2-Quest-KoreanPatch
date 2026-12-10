@@ -1,7 +1,7 @@
 {
   "source_bytes": 2781260840,
-  "target_bytes": 2823122307,
-  "payload_bytes": 96878822,
+  "target_bytes": 2823401910,
+  "payload_bytes": 96030909,
   "sections": [
     {
       "name": "manifest",
@@ -16,8 +16,8 @@
       "type": "UABP",
       "operation": "bsdiff",
       "source_bytes": 43001920,
-      "target_bytes": 43038690,
-      "payload_bytes": 6499680
+      "target_bytes": 43050115,
+      "payload_bytes": 5462365
     },
     {
       "name": "footlong.base_Allies",
@@ -12096,8 +12096,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 600238,
-      "target_bytes": 3753130,
-      "payload_bytes": 2699719
+      "target_bytes": 3779256,
+      "payload_bytes": 2724703
     },
     {
       "name": "footlong.base_dedup_684e8e58",
@@ -12144,24 +12144,24 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1046004,
-      "target_bytes": 7502468,
-      "payload_bytes": 4503655
+      "target_bytes": 7532850,
+      "payload_bytes": 4535911
     },
     {
       "name": "footlong.base_dedup_ee22a0bb",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 133212,
-      "target_bytes": 5127340,
-      "payload_bytes": 3865718
+      "target_bytes": 5154856,
+      "payload_bytes": 3888533
     },
     {
       "name": "footlong.base_dedup_52926881",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 136260,
-      "target_bytes": 3252645,
-      "payload_bytes": 2387978
+      "target_bytes": 3281604,
+      "payload_bytes": 2411184
     },
     {
       "name": "footlong.base_dedup_c75eaace",
@@ -12176,16 +12176,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 128525,
-      "target_bytes": 3225891,
-      "payload_bytes": 2380818
+      "target_bytes": 3252554,
+      "payload_bytes": 2403047
     },
     {
       "name": "footlong.base_dedup_01a516a6",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 140580,
-      "target_bytes": 3075875,
-      "payload_bytes": 2319057
+      "target_bytes": 3103123,
+      "payload_bytes": 2342168
     },
     {
       "name": "footlong.base_dedup_017ab783",
@@ -12816,8 +12816,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 111562,
-      "target_bytes": 3076724,
-      "payload_bytes": 2386293
+      "target_bytes": 3103310,
+      "payload_bytes": 2408247
     },
     {
       "name": "footlong.base_dedup_4f92264b",
@@ -14872,16 +14872,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 17572389,
-      "target_bytes": 20729180,
-      "payload_bytes": 9965865
+      "target_bytes": 20756123,
+      "payload_bytes": 10033300
     },
     {
       "name": "footlong.base_dedup_c74e2892",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1116383,
-      "target_bytes": 2003159,
-      "payload_bytes": 908207
+      "target_bytes": 2022264,
+      "payload_bytes": 831687
     },
     {
       "name": "footlong.base_dedup_6e47b044",
@@ -15744,8 +15744,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3015361,
-      "target_bytes": 6027336,
-      "payload_bytes": 3585930
+      "target_bytes": 6055986,
+      "payload_bytes": 3613862
     },
     {
       "name": "footlong.base_dedup_f0d10d1e",

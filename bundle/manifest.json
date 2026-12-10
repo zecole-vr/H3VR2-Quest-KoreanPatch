@@ -4,31 +4,33 @@
   "package": "com.rustltd.h3vr2",
   "main_name": "footlong.base.hdog",
   "source_sha256": "420c93e2b985a7876309c219143bd804f39fbe2a574de27667f504910ad2ad86",
-  "target_sha256": "a8206140fa2bf60c77c88f2bfc2351295b690e575a9ab2cbed014a3383146b39",
+  "target_sha256": "b97f4440ae8e23ba8bfddb712dea99765c174d717c4d2f47e823543c32e35a12",
   "source_apk_sha256": "e2859c07decea63a21558b81de03ae1bf76eac3ae6423dbea6359b40d20b8363",
-  "compatible_previous": {},
+  "compatible_previous": {
+    "a8206140fa2bf60c77c88f2bfc2351295b690e575a9ab2cbed014a3383146b39": "0.6.0"
+  },
   "name": "H3VR2 Quest Korean",
-  "release": "0.6.0",
-  "patch_version": "0.6.0",
-  "installer_version": "0.6.0",
-  "tool_build": "20261205.1",
+  "release": "0.6.1",
+  "patch_version": "0.6.1",
+  "installer_version": "0.6.1",
+  "tool_build": "20261211.1",
   "version_name": "20261204F",
   "version_code": 200584,
   "source_bytes": 2781260840,
-  "target_bytes": 2823122307,
+  "target_bytes": 2823401910,
   "platform": "quest-standalone",
   "installer_host": "windows-x64",
   "supported_models": [
     "Quest 3",
     "Quest 3S"
   ],
-  "recipe_sha256": "ab48a477627c99ba45bc3b8b982a283bb55e0a875f9a4a5c8b715c7e8d2a418c",
-  "payload_sha256": "5b6ef90d04c8a4a14e5f18f77720214d44fbabccc896b861423ce94ac7064831",
-  "payload_bytes": 96878822,
+  "recipe_sha256": "cde05ad32e581bfb5d2b59fafb8aace684179acc570b9a49ae88b0de058134be",
+  "payload_sha256": "dbfb7b1fe060dae38a5c5d6b568566d153a51ef984911d56c0dc53e7abe7b8f4",
+  "payload_bytes": 96030909,
   "recipe_ops": 2840,
   "backup_suffix": ".zecole-original-200584",
   "publication_status": "PUBLIC",
-  "runtime_baseline": "ui-fix-v68 (게임 업데이트 20261204F/200584용: 0.5.9 내용 port-200578-v66을 객체 단위 3자 병합으로 옮긴 port-200584-v67, 병합 섹션 20개·충돌 0, 허브 번호 재부여는 짝 찾기 역대응으로 글자 검사·한글 대체 글꼴 검사 통과, 허브 새 문구 Repopulation -> 재생성); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
+  "runtime_baseline": "grade-test-v74 (게임 20261204F/200584용: 0.6.0 내용 ui-fix-v68 + 아이템 이름 재활용 등급 색 636개, 이름 없던 아이템 122개에 이름 항목 추가(숨김), 목표 팝업 합자 탄약 셀 -> 탄창, 층 출구 전광판 전용 점 글꼴로 영어 표시, 새 글자 4개); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
   "legacy_original_paths": [
     "/sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-ui-fix-v68.previous"
   ],
@@ -37,7 +39,7 @@
     {
       "name": "footlong.base.hdog",
       "source_sha256": "420c93e2b985a7876309c219143bd804f39fbe2a574de27667f504910ad2ad86",
-      "target_sha256": "a8206140fa2bf60c77c88f2bfc2351295b690e575a9ab2cbed014a3383146b39",
+      "target_sha256": "b97f4440ae8e23ba8bfddb712dea99765c174d717c4d2f47e823543c32e35a12",
       "algorithm": "HDOG section copy and bounded BSDIFF40"
     }
   ],

@@ -1,4 +1,4 @@
-H3VR2 Quest 한국어 패치 0.6.0
+H3VR2 Quest 한국어 패치 0.6.1
 제작자 · 제콜 (ZECOLE) | https://www.youtube.com/@zecole
 저장소: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch
 문의: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/issues/new/choose
@@ -17,9 +17,10 @@ H3VR2 Quest 한국어 패치 0.6.0
 5. ‘설치 완료’를 확인한 다음 게임을 실행합니다. 작업 중 USB를 분리하지 마세요.
 새 한글패치 버전이 나오면 런처가 ‘업데이트 있음’으로 알려 줍니다.
 
-0.6.0 변경 내용
-- 게임 업데이트(20261204F / 200584) 대응: 0.5.9의 번역을 새 게임 데이터로 모두 옮겼습니다.
-- 허브의 적 재생성 표시(Repopulation)를 ‘재생성’으로 번역했습니다.
+0.6.1 변경 내용
+- 손목 시계와 상점 가격표의 아이템 이름을 재활용 등급 색(흰색 F → 초록 → 파랑 → 황토 → 주황 → 보라 S)으로 표시합니다.
+- 아이템 ID로 나오던 장갑·옷·모자·스쿼인 등 117개와 소시그 탄창 5종에 한글 이름을 붙였습니다.
+- 층 출구 전광판을 원래 영어로 표시하고, 목표 팝업의 ‘탄약 셀’을 ‘탄창’으로 바꿨습니다.
 이전 버전 변경 내용: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases
 
 제거·복구
