@@ -1,9 +1,9 @@
-H3VR2 Quest 한국어 패치 0.6.1
+H3VR2 Quest 한국어 패치 0.6.2
 제작자 · 제콜 (ZECOLE) | https://www.youtube.com/@zecole
 저장소: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch
 문의: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/issues/new/choose
 
-지원: Meta Quest 단독판 20261204F / versionCode 200584, Quest 3 / Quest 3S (실기 검증은 Quest 3).
+지원: Meta Quest 단독판 20261210B / versionCode 200596, Quest 3 / Quest 3S (실기 검증은 Quest 3).
 정확한 원본 APK와 데이터 체크섬까지 일치해야 설치합니다.
 다른 게임 버전, Steam/PCVR, Android 휴대폰 설치는 지원하지 않습니다.
 
@@ -17,10 +17,10 @@ H3VR2 Quest 한국어 패치 0.6.1
 5. ‘설치 완료’를 확인한 다음 게임을 실행합니다. 작업 중 USB를 분리하지 마세요.
 새 한글패치 버전이 나오면 런처가 ‘업데이트 있음’으로 알려 줍니다.
 
-0.6.1 변경 내용
-- 손목 시계와 상점 가격표의 아이템 이름을 재활용 등급 색(흰색 F → 초록 → 파랑 → 황토 → 주황 → 보라 S)으로 표시합니다.
-- 아이템 ID로 나오던 장갑·옷·모자·스쿼인 등 117개와 소시그 탄창 5종에 한글 이름을 붙였습니다.
-- 층 출구 전광판을 원래 영어로 표시하고, 목표 팝업의 ‘탄약 셀’을 ‘탄창’으로 바꿨습니다.
+0.6.2 변경 내용
+- 게임 업데이트(20261210B / 200596)에 맞췄습니다. 0.6.1의 번역과 아이템 이름 등급 색을 그대로 옮겼습니다.
+- 새 재활용기 자원 꺼내기 화면과 새 NPC 스타터미트 구출 대사를 번역했습니다.
+- 게임을 업데이트했다면 런처에서 ‘한글패치 설치’로 다시 설치하세요.
 이전 버전 변경 내용: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases
 
 제거·복구
@@ -30,12 +30,12 @@ H3VR2 Quest 한국어 패치 0.6.1
 USB 분리 등으로 중단되면 다시 연결하고 런처에서 다시 실행하면 기록과 해시를 검사하여 이어서 처리합니다.
 불명확한 상태에서는 자동 삭제하지 않으므로 백업과 로그를 보존하여 문의해 주세요.
 예전 설치기 EXE로 설치했어도 런처가 같은 백업과 기록을 이어서 사용합니다.
-PC: %LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200584
-기기: /sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-original-200584
+PC: %LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200596
+기기: /sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-original-200596
 원본 백업은 제거 후에도 복구 안전성을 위해 보존합니다.
 
 게임 업데이트 후
-게임이 20261204F로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.5.9 이하)가 사라집니다.
+게임이 20261210B로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.6.1 이하)가 사라집니다.
 런처에서 ‘한글패치 설치’로 다시 설치하면 됩니다.
 
 필수 환경
