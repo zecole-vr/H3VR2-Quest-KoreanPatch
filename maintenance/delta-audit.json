@@ -1,7 +1,7 @@
 {
   "source_bytes": 2783160088,
-  "target_bytes": 2825249854,
-  "payload_bytes": 96057726,
+  "target_bytes": 2825249924,
+  "payload_bytes": 96057674,
   "sections": [
     {
       "name": "manifest",
@@ -8224,8 +8224,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 34610555,
-      "target_bytes": 37181253,
-      "payload_bytes": 12473494
+      "target_bytes": 37181323,
+      "payload_bytes": 12473442
     },
     {
       "name": "footlong.base_ProcGenDummyLightProbes",

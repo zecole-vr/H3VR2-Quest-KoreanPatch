@@ -24,9 +24,9 @@
   "publication": "Windows 설치기",
   "distribution": "single-exe",
   "installer_host": "windows-x64",
-  "installer_version": "0.6.2",
-  "patch_version": "0.6.2",
-  "tool_build": "20261211.2",
+  "installer_version": "0.6.3",
+  "patch_version": "0.6.3",
+  "tool_build": "20261211.3",
   "supported_models": [
     "Quest 3",
     "Quest 3S"

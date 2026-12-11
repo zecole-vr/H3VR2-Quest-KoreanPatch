@@ -4,31 +4,33 @@
   "package": "com.rustltd.h3vr2",
   "main_name": "footlong.base.hdog",
   "source_sha256": "250950832ad4461d7d08a7746d9649635db463359653847454ee8037d6f58eb8",
-  "target_sha256": "7af33898e65832f285894c4a58f61304f9a1c7e66861f1a29f15e0fe386d123c",
+  "target_sha256": "369f9c76e3a5afd514ee3874129b2b3030ee6d242d11ebda33fbc356639b5f57",
   "source_apk_sha256": "9ac9efef30bc1be5c9317202b7f6bae309a10d3bc8e04ba2e75dd3774732e80c",
-  "compatible_previous": {},
+  "compatible_previous": {
+    "7af33898e65832f285894c4a58f61304f9a1c7e66861f1a29f15e0fe386d123c": "0.6.2"
+  },
   "name": "H3VR2 Quest Korean",
-  "release": "0.6.2",
-  "patch_version": "0.6.2",
-  "installer_version": "0.6.2",
-  "tool_build": "20261211.2",
+  "release": "0.6.3",
+  "patch_version": "0.6.3",
+  "installer_version": "0.6.3",
+  "tool_build": "20261211.3",
   "version_name": "20261210B",
   "version_code": 200596,
   "source_bytes": 2783160088,
-  "target_bytes": 2825249854,
+  "target_bytes": 2825249924,
   "platform": "quest-standalone",
   "installer_host": "windows-x64",
   "supported_models": [
     "Quest 3",
     "Quest 3S"
   ],
-  "recipe_sha256": "1677fc458e6a1b700bbb0daf7ed26f973b26b65b5ead07d7888772778860403b",
-  "payload_sha256": "429d5d02af4527a56ca58042c4a2de3dadda54ff9de8145a2675b2ece42764af",
-  "payload_bytes": 96057726,
+  "recipe_sha256": "c1ff87139bbda7666d97293cc0bc65308fbe73710360c3c081d28ff6b15bd393",
+  "payload_sha256": "6e141558a81a1032b29c4e0f28b47d59a35a034101c8f294bbaf00efbfb10709",
+  "payload_bytes": 96057674,
   "recipe_ops": 2849,
   "backup_suffix": ".zecole-original-200596",
   "publication_status": "PUBLIC",
-  "runtime_baseline": "ui-fix-v76 (게임 20261210B/200596용: 0.6.1 내용 grade-test-v74를 객체 단위 3자 병합으로 이식한 port-200596-v75 + 재활용기 자원 꺼내기 패널 17곳·허브 개발용 메뉴 2개·스타터미트 구출 대사 2줄 번역); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
+  "runtime_baseline": "ui-fix-v77 (게임 20261210B/200596용: 0.6.2 내용 ui-fix-v76 + 허브 캠페인·자유 플레이 경비 재생성, 캠페인 날씨·비용, 자유 플레이 날씨 칸 제목·선택 목록 번역 복구); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
   "legacy_original_paths": [
     "/sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-ui-fix-v76.previous"
   ],
@@ -37,7 +39,7 @@
     {
       "name": "footlong.base.hdog",
       "source_sha256": "250950832ad4461d7d08a7746d9649635db463359653847454ee8037d6f58eb8",
-      "target_sha256": "7af33898e65832f285894c4a58f61304f9a1c7e66861f1a29f15e0fe386d123c",
+      "target_sha256": "369f9c76e3a5afd514ee3874129b2b3030ee6d242d11ebda33fbc356639b5f57",
       "algorithm": "HDOG section copy and bounded BSDIFF40"
     }
   ],

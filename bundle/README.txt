@@ -1,4 +1,4 @@
-H3VR2 Quest 한국어 패치 0.6.2
+H3VR2 Quest 한국어 패치 0.6.3
 제작자 · 제콜 (ZECOLE) | https://www.youtube.com/@zecole
 저장소: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch
 문의: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/issues/new/choose
@@ -17,10 +17,10 @@ H3VR2 Quest 한국어 패치 0.6.2
 5. ‘설치 완료’를 확인한 다음 게임을 실행합니다. 작업 중 USB를 분리하지 마세요.
 새 한글패치 버전이 나오면 런처가 ‘업데이트 있음’으로 알려 줍니다.
 
-0.6.2 변경 내용
-- 게임 업데이트(20261210B / 200596)에 맞췄습니다. 0.6.1의 번역과 아이템 이름 등급 색을 그대로 옮겼습니다.
-- 새 재활용기 자원 꺼내기 화면과 새 NPC 스타터미트 구출 대사를 번역했습니다.
-- 게임을 업데이트했다면 런처에서 ‘한글패치 설치’로 다시 설치하세요.
+0.6.3 변경 내용
+- 허브 캠페인 화면의 ‘경비 재생성’·‘날씨’·‘비용’을 번역했습니다.
+- 0.6.2에서 영어로 돌아갔던 자유 플레이 날씨 칸을 다시 번역하고, ‘재생성’을 ‘경비 재생성’으로 맞췄습니다.
+- 0.6.2를 설치했다면 런처에서 ‘업데이트 있음’으로 바로 업데이트할 수 있습니다.
 이전 버전 변경 내용: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases
 
 제거·복구
