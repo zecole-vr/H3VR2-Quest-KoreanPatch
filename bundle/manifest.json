@@ -3,43 +3,41 @@
   "game": "Hot Dogs, Horseshoes & Hand Grenades 2",
   "package": "com.rustltd.h3vr2",
   "main_name": "footlong.base.hdog",
-  "source_sha256": "250950832ad4461d7d08a7746d9649635db463359653847454ee8037d6f58eb8",
-  "target_sha256": "369f9c76e3a5afd514ee3874129b2b3030ee6d242d11ebda33fbc356639b5f57",
-  "source_apk_sha256": "9ac9efef30bc1be5c9317202b7f6bae309a10d3bc8e04ba2e75dd3774732e80c",
-  "compatible_previous": {
-    "7af33898e65832f285894c4a58f61304f9a1c7e66861f1a29f15e0fe386d123c": "0.6.2"
-  },
+  "source_sha256": "c15b57720a058792d884653d720f96e682aac8ef5c1180baaacaa2d698529ee0",
+  "target_sha256": "1f178ef7f81f00557c68dda5999d5695ae6b2e2789f2f8e7582bb7c46d8702ae",
+  "source_apk_sha256": "d7708b0509773b8460ee124bfe3af8d12d256808ac6d4e1414671326764933df",
+  "compatible_previous": {},
   "name": "H3VR2 Quest Korean",
-  "release": "0.6.3",
-  "patch_version": "0.6.3",
-  "installer_version": "0.6.3",
-  "tool_build": "20261211.3",
-  "version_name": "20261210B",
-  "version_code": 200596,
-  "source_bytes": 2783160088,
-  "target_bytes": 2825249924,
+  "release": "0.6.4",
+  "patch_version": "0.6.4",
+  "installer_version": "0.6.4",
+  "tool_build": "20261218.1",
+  "version_name": "20261215C",
+  "version_code": 200599,
+  "source_bytes": 2783160031,
+  "target_bytes": 2825249867,
   "platform": "quest-standalone",
   "installer_host": "windows-x64",
   "supported_models": [
     "Quest 3",
     "Quest 3S"
   ],
-  "recipe_sha256": "c1ff87139bbda7666d97293cc0bc65308fbe73710360c3c081d28ff6b15bd393",
-  "payload_sha256": "6e141558a81a1032b29c4e0f28b47d59a35a034101c8f294bbaf00efbfb10709",
+  "recipe_sha256": "fac83067c9187785b067523d3bb0b1baff45dea054feb5953f052a39dc8ed82a",
+  "payload_sha256": "6063f1a2c04a4d93726a868dc247e94a816b79b28b032759fb91520b890423a5",
   "payload_bytes": 96057674,
   "recipe_ops": 2849,
-  "backup_suffix": ".zecole-original-200596",
+  "backup_suffix": ".zecole-original-200599",
   "publication_status": "PUBLIC",
-  "runtime_baseline": "ui-fix-v77 (게임 20261210B/200596용: 0.6.2 내용 ui-fix-v76 + 허브 캠페인·자유 플레이 경비 재생성, 캠페인 날씨·비용, 자유 플레이 날씨 칸 제목·선택 목록 번역 복구); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
+  "runtime_baseline": "port-200599-v78 (게임 20261215C/200599용: 0.6.3 내용 ui-fix-v77의 번역 섹션 75개를 그대로 옮김, 겹침 없음); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
   "legacy_original_paths": [
-    "/sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-ui-fix-v76.previous"
+    "/sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-port-200599-v78.previous"
   ],
   "legacy_builds": {},
   "patch_files": [
     {
       "name": "footlong.base.hdog",
-      "source_sha256": "250950832ad4461d7d08a7746d9649635db463359653847454ee8037d6f58eb8",
-      "target_sha256": "369f9c76e3a5afd514ee3874129b2b3030ee6d242d11ebda33fbc356639b5f57",
+      "source_sha256": "c15b57720a058792d884653d720f96e682aac8ef5c1180baaacaa2d698529ee0",
+      "target_sha256": "1f178ef7f81f00557c68dda5999d5695ae6b2e2789f2f8e7582bb7c46d8702ae",
       "algorithm": "HDOG section copy and bounded BSDIFF40"
     }
   ],

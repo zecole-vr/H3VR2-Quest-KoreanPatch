@@ -1,9 +1,9 @@
-H3VR2 Quest 한국어 패치 0.6.3
+H3VR2 Quest 한국어 패치 0.6.4
 제작자 · 제콜 (ZECOLE) | https://www.youtube.com/@zecole
 저장소: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch
 문의: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/issues/new/choose
 
-지원: Meta Quest 단독판 20261210B / versionCode 200596, Quest 3 / Quest 3S (실기 검증은 Quest 3).
+지원: Meta Quest 단독판 20261215C / versionCode 200599, Quest 3 / Quest 3S (실기 검증은 Quest 3).
 정확한 원본 APK와 데이터 체크섬까지 일치해야 설치합니다.
 다른 게임 버전, Steam/PCVR, Android 휴대폰 설치는 지원하지 않습니다.
 
@@ -17,10 +17,9 @@ H3VR2 Quest 한국어 패치 0.6.3
 5. ‘설치 완료’를 확인한 다음 게임을 실행합니다. 작업 중 USB를 분리하지 마세요.
 새 한글패치 버전이 나오면 런처가 ‘업데이트 있음’으로 알려 줍니다.
 
-0.6.3 변경 내용
-- 허브 캠페인 화면의 ‘경비 재생성’·‘날씨’·‘비용’을 번역했습니다.
-- 0.6.2에서 영어로 돌아갔던 자유 플레이 날씨 칸을 다시 번역하고, ‘재생성’을 ‘경비 재생성’으로 맞췄습니다.
-- 0.6.2를 설치했다면 런처에서 ‘업데이트 있음’으로 바로 업데이트할 수 있습니다.
+0.6.4 변경 내용
+- 게임 업데이트(20261215C / 200599)에 맞췄습니다. 0.6.3의 번역을 그대로 옮겼고 번역 내용은 같습니다.
+- 게임을 업데이트했다면 런처에서 ‘한글패치 설치’로 다시 설치하세요.
 이전 버전 변경 내용: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases
 
 제거·복구
@@ -30,12 +29,12 @@ H3VR2 Quest 한국어 패치 0.6.3
 USB 분리 등으로 중단되면 다시 연결하고 런처에서 다시 실행하면 기록과 해시를 검사하여 이어서 처리합니다.
 불명확한 상태에서는 자동 삭제하지 않으므로 백업과 로그를 보존하여 문의해 주세요.
 예전 설치기 EXE로 설치했어도 런처가 같은 백업과 기록을 이어서 사용합니다.
-PC: %LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200596
-기기: /sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-original-200596
+PC: %LOCALAPPDATA%\ZECOLE\H3VR2\Quest\<기기ID>\200599
+기기: /sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-original-200599
 원본 백업은 제거 후에도 복구 안전성을 위해 보존합니다.
 
 게임 업데이트 후
-게임이 20261210B로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.6.1 이하)가 사라집니다.
+게임이 20261215C로 업데이트되면 게임 데이터가 새 원본으로 바뀌어 이전 한글패치(0.6.3 이하)가 사라집니다.
 런처에서 ‘한글패치 설치’로 다시 설치하면 됩니다.
 
 필수 환경

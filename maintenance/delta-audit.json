@@ -1,6 +1,6 @@
 {
-  "source_bytes": 2783160088,
-  "target_bytes": 2825249924,
+  "source_bytes": 2783160031,
+  "target_bytes": 2825249867,
   "payload_bytes": 96057674,
   "sections": [
     {
@@ -527,8 +527,8 @@
       "name": "footlong.base_Adapter_HandleRailFlat",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1806637,
-      "target_bytes": 1806637,
+      "source_bytes": 1806636,
+      "target_bytes": 1806636,
       "payload_bytes": 0
     },
     {
@@ -543,48 +543,48 @@
       "name": "footlong.base_Adapter_PistolRailBridge",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2096386,
-      "target_bytes": 2096386,
+      "source_bytes": 2096385,
+      "target_bytes": 2096385,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Adapter_PistolRailHalf",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2018999,
-      "target_bytes": 2018999,
+      "source_bytes": 2018998,
+      "target_bytes": 2018998,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Adapter_PistolRailUniversal",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2045822,
-      "target_bytes": 2045822,
+      "source_bytes": 2045821,
+      "target_bytes": 2045821,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Adapter_RSRRailAdapter_1913Rail",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1970523,
-      "target_bytes": 1970523,
+      "source_bytes": 1970522,
+      "target_bytes": 1970522,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Adapter_SVDUniversal_RSR303M",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2004119,
-      "target_bytes": 2004119,
+      "source_bytes": 2004118,
+      "target_bytes": 2004118,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Bayonet_M1917",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 5865463,
-      "target_bytes": 5865463,
+      "source_bytes": 5865462,
+      "target_bytes": 5865462,
       "payload_bytes": 0
     },
     {
@@ -599,8 +599,8 @@
       "name": "footlong.base_Bayonet_Trapdoor1884",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3302287,
-      "target_bytes": 3302287,
+      "source_bytes": 3302286,
+      "target_bytes": 3302286,
       "payload_bytes": 0
     },
     {
@@ -615,8 +615,8 @@
       "name": "footlong.base_C7Bayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1441721,
-      "target_bytes": 1441721,
+      "source_bytes": 1441718,
+      "target_bytes": 1441718,
       "payload_bytes": 0
     },
     {
@@ -631,72 +631,72 @@
       "name": "footlong.base_CANBayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1950486,
-      "target_bytes": 1950486,
+      "source_bytes": 1950485,
+      "target_bytes": 1950485,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_EG2000FBayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1997521,
-      "target_bytes": 1997521,
+      "source_bytes": 1997518,
+      "target_bytes": 1997518,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_K77Bayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1962811,
-      "target_bytes": 1962811,
+      "source_bytes": 1962810,
+      "target_bytes": 1962810,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_M7Bayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 362307,
-      "target_bytes": 362307,
+      "source_bytes": 362304,
+      "target_bytes": 362304,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_M9Bayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 306517,
-      "target_bytes": 306517,
+      "source_bytes": 306516,
+      "target_bytes": 306516,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_M9BayonetBlack",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 4865978,
-      "target_bytes": 4865978,
+      "source_bytes": 4865977,
+      "target_bytes": 4865977,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_USMCBayonet",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2038957,
-      "target_bytes": 2038957,
+      "source_bytes": 2038956,
+      "target_bytes": 2038956,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_CQSlingMount",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1038365,
-      "target_bytes": 1038365,
+      "source_bytes": 1038364,
+      "target_bytes": 1038364,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_GunNut",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2398204,
-      "target_bytes": 2398204,
+      "source_bytes": 2398203,
+      "target_bytes": 2398203,
       "payload_bytes": 0
     },
     {
@@ -711,64 +711,64 @@
       "name": "footlong.base_Decoration_KRailCover_2Rib",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 614624,
-      "target_bytes": 614624,
+      "source_bytes": 614623,
+      "target_bytes": 614623,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_KRailCover_4Rib",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 523357,
-      "target_bytes": 523357,
+      "source_bytes": 523356,
+      "target_bytes": 523356,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_KRailCover_5Rib",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 496729,
-      "target_bytes": 496729,
+      "source_bytes": 496728,
+      "target_bytes": 496728,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_KRailCover_6Rib",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 475919,
-      "target_bytes": 475919,
+      "source_bytes": 475918,
+      "target_bytes": 475918,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_KRailCover_9Rib",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 440820,
-      "target_bytes": 440820,
+      "source_bytes": 440819,
+      "target_bytes": 440819,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_KRailCover_11Rib",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 393560,
-      "target_bytes": 393560,
+      "source_bytes": 393559,
+      "target_bytes": 393559,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_RailCharm_Handgrenade",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 546048,
-      "target_bytes": 546048,
+      "source_bytes": 546047,
+      "target_bytes": 546047,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Decoration_RailCharm_Horseshoe",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 495040,
-      "target_bytes": 495040,
+      "source_bytes": 495041,
+      "target_bytes": 495041,
       "payload_bytes": 0
     },
     {
@@ -783,8 +783,8 @@
       "name": "footlong.base_Decoration_RailCharm_Lemon",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 979354,
-      "target_bytes": 979354,
+      "source_bytes": 979353,
+      "target_bytes": 979353,
       "payload_bytes": 0
     },
     {
@@ -799,16 +799,16 @@
       "name": "footlong.base_Foregrip_KVertForegrip",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 868016,
-      "target_bytes": 868016,
+      "source_bytes": 868015,
+      "target_bytes": 868015,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Foregrip_Mk46",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 437385,
-      "target_bytes": 437385,
+      "source_bytes": 437384,
+      "target_bytes": 437384,
       "payload_bytes": 0
     },
     {
@@ -823,16 +823,16 @@
       "name": "footlong.base_Foregrip_Mk46k",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 497413,
-      "target_bytes": 497413,
+      "source_bytes": 497412,
+      "target_bytes": 497412,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Foregrip_Mk46k_Tan",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1046877,
-      "target_bytes": 1046877,
+      "source_bytes": 1046891,
+      "target_bytes": 1046891,
       "payload_bytes": 0
     },
     {
@@ -847,72 +847,72 @@
       "name": "footlong.base_Foregrip_MPAngledForegrip",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1969324,
-      "target_bytes": 1969324,
+      "source_bytes": 1969323,
+      "target_bytes": 1969323,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Foregrip_Shift",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1805004,
-      "target_bytes": 1805004,
+      "source_bytes": 1805003,
+      "target_bytes": 1805003,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_A4CarryHandle",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6162705,
-      "target_bytes": 6162705,
+      "source_bytes": 6162704,
+      "target_bytes": 6162704,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_AntiAircraft_Front",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 444041,
-      "target_bytes": 444041,
+      "source_bytes": 444040,
+      "target_bytes": 444040,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_AntiAircraft_Rear",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 581621,
-      "target_bytes": 581621,
+      "source_bytes": 581620,
+      "target_bytes": 581620,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_K300RearSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 873883,
-      "target_bytes": 873883,
+      "source_bytes": 873882,
+      "target_bytes": 873882,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_K600RearSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 945618,
-      "target_bytes": 945618,
+      "source_bytes": 945617,
+      "target_bytes": 945617,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_KFrontSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 889392,
-      "target_bytes": 889392,
+      "source_bytes": 889391,
+      "target_bytes": 889391,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_KMicro300RearSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 848211,
-      "target_bytes": 848211,
+      "source_bytes": 848210,
+      "target_bytes": 848210,
       "payload_bytes": 0
     },
     {
@@ -927,8 +927,8 @@
       "name": "footlong.base_IronSight_KMicroFrontSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 888050,
-      "target_bytes": 888050,
+      "source_bytes": 888049,
+      "target_bytes": 888049,
       "payload_bytes": 0
     },
     {
@@ -943,8 +943,8 @@
       "name": "footlong.base_IronSight_LM8RearSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2264252,
-      "target_bytes": 2264252,
+      "source_bytes": 2264251,
+      "target_bytes": 2264251,
       "payload_bytes": 0
     },
     {
@@ -959,8 +959,8 @@
       "name": "footlong.base_IronSight_SCAR",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2201902,
-      "target_bytes": 2201902,
+      "source_bytes": 2201901,
+      "target_bytes": 2201901,
       "payload_bytes": 0
     },
     {
@@ -975,24 +975,24 @@
       "name": "footlong.base_IronSight_ScorpionLPAFrontSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 597082,
-      "target_bytes": 597082,
+      "source_bytes": 597081,
+      "target_bytes": 597081,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_ScorpionLPARearSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 486644,
-      "target_bytes": 486644,
+      "source_bytes": 486643,
+      "target_bytes": 486643,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_IronSight_ScorpionRearSight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 575925,
-      "target_bytes": 575925,
+      "source_bytes": 575924,
+      "target_bytes": 575924,
       "payload_bytes": 0
     },
     {
@@ -1015,32 +1015,32 @@
       "name": "footlong.base_Laser_Nstar",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2188425,
-      "target_bytes": 2188425,
+      "source_bytes": 2188424,
+      "target_bytes": 2188424,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Laser_NstarSlim",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2111326,
-      "target_bytes": 2111326,
+      "source_bytes": 2111325,
+      "target_bytes": 2111325,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Laser_OZLaser",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2083902,
-      "target_bytes": 2083902,
+      "source_bytes": 2083900,
+      "target_bytes": 2083900,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MountACOG_Rail",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1866836,
-      "target_bytes": 1866836,
+      "source_bytes": 1866835,
+      "target_bytes": 1866835,
       "payload_bytes": 0
     },
     {
@@ -1063,16 +1063,16 @@
       "name": "footlong.base_MountACOGMini_MicroprismSpacerCantilever",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 326182,
-      "target_bytes": 326182,
+      "source_bytes": 326181,
+      "target_bytes": 326181,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MountAMicro_Spacer30mm",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 339262,
-      "target_bytes": 339262,
+      "source_bytes": 339261,
+      "target_bytes": 339261,
       "payload_bytes": 0
     },
     {
@@ -1087,16 +1087,16 @@
       "name": "footlong.base_MountAMicro_Standard",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 765530,
-      "target_bytes": 765530,
+      "source_bytes": 765529,
+      "target_bytes": 765529,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MountRMR_ACOG35",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1775191,
-      "target_bytes": 1775191,
+      "source_bytes": 1775190,
+      "target_bytes": 1775190,
       "payload_bytes": 0
     },
     {
@@ -1111,40 +1111,40 @@
       "name": "footlong.base_MountRMR_HighMount",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1969051,
-      "target_bytes": 1969051,
+      "source_bytes": 1969050,
+      "target_bytes": 1969050,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MountRMR_LowMount",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1853644,
-      "target_bytes": 1853644,
+      "source_bytes": 1853643,
+      "target_bytes": 1853643,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MountRMR_SLMount",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1928018,
-      "target_bytes": 1928018,
+      "source_bytes": 1928019,
+      "target_bytes": 1928019,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MuzzleDevice_A2FlashHider",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 992510,
-      "target_bytes": 992510,
+      "source_bytes": 992509,
+      "target_bytes": 992509,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_MuzzleDevice_B51FlashHider",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 941183,
-      "target_bytes": 941183,
+      "source_bytes": 941182,
+      "target_bytes": 941182,
       "payload_bytes": 0
     },
     {
@@ -1175,72 +1175,72 @@
       "name": "footlong.base_MuzzleDevice_SMBrake",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 820665,
-      "target_bytes": 820665,
+      "source_bytes": 820664,
+      "target_bytes": 820664,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailAngled_LowDouble",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 379434,
-      "target_bytes": 379434,
+      "source_bytes": 379433,
+      "target_bytes": 379433,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailAngled_LowSingle",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 397011,
-      "target_bytes": 397011,
+      "source_bytes": 397010,
+      "target_bytes": 397010,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailAngled_TallDouble",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 448945,
-      "target_bytes": 448945,
+      "source_bytes": 448944,
+      "target_bytes": 448944,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailAngled_TallSingle",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 443422,
-      "target_bytes": 443422,
+      "source_bytes": 443421,
+      "target_bytes": 443421,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailExtender_AxisShift",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 631286,
-      "target_bytes": 631286,
+      "source_bytes": 631285,
+      "target_bytes": 631285,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailExtender_AxisTilt",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 429633,
-      "target_bytes": 429633,
+      "source_bytes": 429632,
+      "target_bytes": 429632,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailExtender_AxisTiltDoubleSided",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 426744,
-      "target_bytes": 426744,
+      "source_bytes": 426743,
+      "target_bytes": 426743,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_RailExtender_AxisTiltForward",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 449829,
-      "target_bytes": 449829,
+      "source_bytes": 449828,
+      "target_bytes": 449828,
       "payload_bytes": 0
     },
     {
@@ -1255,32 +1255,32 @@
       "name": "footlong.base_RailExtender_Short",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 348831,
-      "target_bytes": 348831,
+      "source_bytes": 348830,
+      "target_bytes": 348830,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Reflex_ClassicHolosight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6323119,
-      "target_bytes": 6323119,
+      "source_bytes": 6323118,
+      "target_bytes": 6323118,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Reflex_EXP3",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6351988,
-      "target_bytes": 6351988,
+      "source_bytes": 6351989,
+      "target_bytes": 6351989,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Reflex_H507C",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2061545,
-      "target_bytes": 2061545,
+      "source_bytes": 2061544,
+      "target_bytes": 2061544,
       "payload_bytes": 0
     },
     {
@@ -1295,32 +1295,32 @@
       "name": "footlong.base_Reflex_MegadotPanner",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2158483,
-      "target_bytes": 2158483,
+      "source_bytes": 2158482,
+      "target_bytes": 2158482,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Reflex_MicroT2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2995570,
-      "target_bytes": 2995570,
+      "source_bytes": 2995569,
+      "target_bytes": 2995569,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Reflex_RMR",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 458584,
-      "target_bytes": 458584,
+      "source_bytes": 458583,
+      "target_bytes": 458583,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Reflex_S2Sight",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7110803,
-      "target_bytes": 7110803,
+      "source_bytes": 7110802,
+      "target_bytes": 7110802,
       "payload_bytes": 0
     },
     {
@@ -1335,32 +1335,32 @@
       "name": "footlong.base_Reflex_SRO",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 3544504,
-      "target_bytes": 3544504,
+      "source_bytes": 3544503,
+      "target_bytes": 3544503,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Riser_KRailRiserHigh",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2052258,
-      "target_bytes": 2052258,
+      "source_bytes": 2052257,
+      "target_bytes": 2052257,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Riser_QuickRiser",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1842166,
-      "target_bytes": 1842166,
+      "source_bytes": 1842167,
+      "target_bytes": 1842167,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Riser_UTRiserShort",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1928711,
-      "target_bytes": 1928711,
+      "source_bytes": 1928710,
+      "target_bytes": 1928710,
       "payload_bytes": 0
     },
     {
@@ -1375,40 +1375,40 @@
       "name": "footlong.base_Scope_3xMicroprism",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7231115,
-      "target_bytes": 7231115,
+      "source_bytes": 7231114,
+      "target_bytes": 7231114,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Scope_ACOGTA31",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 6175427,
-      "target_bytes": 6175427,
+      "source_bytes": 6175425,
+      "target_bytes": 6175425,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Scope_GhostDR_1_4x",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7034718,
-      "target_bytes": 7034718,
+      "source_bytes": 7034717,
+      "target_bytes": 7034717,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Scope_MosinPU",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 7217405,
-      "target_bytes": 7217405,
+      "source_bytes": 7217404,
+      "target_bytes": 7217404,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Scope_VRZ_1_6x24mm",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 8124956,
-      "target_bytes": 8124956,
+      "source_bytes": 8124957,
+      "target_bytes": 8124957,
       "payload_bytes": 0
     },
     {
@@ -1423,8 +1423,8 @@
       "name": "footlong.base_Suppressor_KNT4",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 417189,
-      "target_bytes": 417189,
+      "source_bytes": 417191,
+      "target_bytes": 417191,
       "payload_bytes": 0
     },
     {
@@ -1447,56 +1447,56 @@
       "name": "footlong.base_Suppressor_Magma45K",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 373713,
-      "target_bytes": 373713,
+      "source_bytes": 373712,
+      "target_bytes": 373712,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Suppressor_OilFilter",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2090341,
-      "target_bytes": 2090341,
+      "source_bytes": 2090340,
+      "target_bytes": 2090340,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Suppressor_PBS1",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1991386,
-      "target_bytes": 1991386,
+      "source_bytes": 1991385,
+      "target_bytes": 1991385,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Suppressor_R2",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 2702243,
-      "target_bytes": 2702243,
+      "source_bytes": 2702242,
+      "target_bytes": 2702242,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Suppressor_Sol22",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1304802,
-      "target_bytes": 1304802,
+      "source_bytes": 1304801,
+      "target_bytes": 1304801,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Suppressor_SRC",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 1251845,
-      "target_bytes": 1251845,
+      "source_bytes": 1251860,
+      "target_bytes": 1251860,
       "payload_bytes": 0
     },
     {
       "name": "footlong.base_Suppressor_SRC_Tan",
       "type": "UABR",
       "operation": "copy",
-      "source_bytes": 4224328,
-      "target_bytes": 4224328,
+      "source_bytes": 4224327,
+      "target_bytes": 4224327,
       "payload_bytes": 0
     },
     {
