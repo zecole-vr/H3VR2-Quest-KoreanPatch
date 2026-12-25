@@ -1,4 +1,4 @@
-H3VR2 Quest 한국어 패치 0.6.5
+H3VR2 Quest 한국어 패치 0.7.0
 제작자 · 제콜 (ZECOLE) | https://www.youtube.com/@zecole
 저장소: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch
 문의: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/issues/new/choose
@@ -17,10 +17,9 @@ H3VR2 Quest 한국어 패치 0.6.5
 5. ‘설치 완료’를 확인한 다음 게임을 실행합니다. 작업 중 USB를 분리하지 마세요.
 새 한글패치 버전이 나오면 런처가 ‘업데이트 있음’으로 알려 줍니다.
 
-0.6.5 변경 내용
-- 게임 업데이트(20261221A / 200609)에 맞췄습니다. 0.6.4의 번역을 모두 옮겼습니다.
-- 새 아이템 이름 22개, 손목 메뉴의 총기·조준경 설정, SPAS-12 장전 안내판을 번역했습니다.
-- 게임을 업데이트했다면 런처에서 ‘한글패치 설치’로 다시 설치하세요.
+0.7.0 변경 내용
+- 내려받는 설치 파일을 112MB에서 약 30MB로 줄였습니다. 번역 내용은 0.6.5와 같습니다.
+- 0.6.5를 설치했다면 런처에서 바로 업데이트할 수 있습니다.
 이전 버전 변경 내용: https://github.com/zecole-vr/H3VR2-Quest-KoreanPatch/releases
 
 제거·복구

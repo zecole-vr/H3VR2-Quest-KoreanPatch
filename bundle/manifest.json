@@ -4,31 +4,33 @@
   "package": "com.rustltd.h3vr2",
   "main_name": "footlong.base.hdog",
   "source_sha256": "310b37b91c828c7b3342a33bd1e7e7769c39d290f49aedf8b1de0d5800232ac7",
-  "target_sha256": "47228953ef4f99c8166571a39f55ed84f0b202612a81bd0c9dc33153974e0c5f",
+  "target_sha256": "72f021610810d2d5e82c81ef4b56af68f1ca1dc144defab58c6b6849dcab41e3",
   "source_apk_sha256": "60abef5ca4fc23fcc421c5cd15a6e3171ef7dc7094289318f65976dcda6c9d02",
-  "compatible_previous": {},
+  "compatible_previous": {
+    "47228953ef4f99c8166571a39f55ed84f0b202612a81bd0c9dc33153974e0c5f": "0.6.5"
+  },
   "name": "H3VR2 Quest Korean",
-  "release": "0.6.5",
-  "patch_version": "0.6.5",
-  "installer_version": "0.6.5",
-  "tool_build": "20261225.1",
+  "release": "0.7.0",
+  "patch_version": "0.7.0",
+  "installer_version": "0.7.0",
+  "tool_build": "20261225.2",
   "version_name": "20261221A",
   "version_code": 200609,
   "source_bytes": 2901903281,
-  "target_bytes": 2944284621,
+  "target_bytes": 2943382914,
   "platform": "quest-standalone",
   "installer_host": "windows-x64",
   "supported_models": [
     "Quest 3",
     "Quest 3S"
   ],
-  "recipe_sha256": "0138dd77cb04720b5585c1ad5cbc1ec4cba67bcd22dfd55053120d5581d7b267",
-  "payload_sha256": "80a37cced495a15b40d42ec6d0e0c0cf3829a77fe1a16b346fe2c6140b99a87e",
-  "payload_bytes": 112303505,
-  "recipe_ops": 2890,
+  "recipe_sha256": "ca38d605b5484c6939f9431854b47112d5561f085f823ec6246f411eed01656d",
+  "payload_sha256": "45c5cd6f46f4c311340655ad14c9360fb680c32d3ec92e1a054d4ea777b39beb",
+  "payload_bytes": 30627896,
+  "recipe_ops": 553,
   "backup_suffix": ".zecole-original-200609",
   "publication_status": "PUBLIC",
-  "runtime_baseline": "ui-fix-v80 (게임 20261221A/200609용: 0.6.4 번역을 객체 단위로 이식하고 새 아이템·설정 메뉴·안내판을 번역함); Quest 3에 같은 바이트를 설치하고 해시를 확인함",
+  "runtime_baseline": "slim-v81 (0.6.5 내용 ui-fix-v80과 객체·스트림이 모두 같고 압축·배치만 원본에 맞춤); Quest 3에 같은 바이트를 설치해 게임 안에서 확인함",
   "legacy_original_paths": [
     "/sdcard/Android/obb/com.rustltd.h3vr2/footlong.base.hdog.zecole-ui-fix-v80.previous"
   ],
@@ -37,7 +39,7 @@
     {
       "name": "footlong.base.hdog",
       "source_sha256": "310b37b91c828c7b3342a33bd1e7e7769c39d290f49aedf8b1de0d5800232ac7",
-      "target_sha256": "47228953ef4f99c8166571a39f55ed84f0b202612a81bd0c9dc33153974e0c5f",
+      "target_sha256": "72f021610810d2d5e82c81ef4b56af68f1ca1dc144defab58c6b6849dcab41e3",
       "algorithm": "HDOG section copy and bounded BSDIFF40"
     }
   ],

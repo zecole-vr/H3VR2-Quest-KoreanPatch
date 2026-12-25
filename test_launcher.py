@@ -44,7 +44,7 @@ class ShippedManifestTests(unittest.TestCase):
  def setUp(self):self.tmp=__import__('tempfile').TemporaryDirectory();self.old=launcher.STORAGE;launcher.STORAGE=Path(self.tmp.name);self.api=launcher.Api()
  def tearDown(self):launcher.STORAGE=self.old;self.tmp.cleanup()
  def test_targets_new_game_without_old_update_sources(self):
-  m=self.api.manifest;self.assertEqual((m['version_name'],m['version_code']),('20261221A',200609));self.assertEqual(m['compatible_previous'],{})
+  m=self.api.manifest;self.assertEqual((m['version_name'],m['version_code']),('20261221A',200609));self.assertEqual(m['compatible_previous'],{'47228953ef4f99c8166571a39f55ed84f0b202612a81bd0c9dc33153974e0c5f':'0.6.5'})
   old={self.V43,'85b8f8eae4b5ca39de212720bbb53037223915825a8c83d5983f05dce4880520','b58836fe1d2a9125b73bf5d6d914428d2f56b3e916627f3989c6ffaca75c836d','2a43704a757e23933a6ca34ebc076e730ed94de7d5eba6b87d875b7f8f03ddc3','01ba10560f43e03a6f8f05e2ffd65c8d1ea956261fb893ef42eb4c03deb42731','d3f6435835af6c208eb0e28cf1786539bcce9765f728e40438443fa9ba7f3d5e','4b217ec0001564cf65a015ff4d57e12dc1ad5b1884b65349a121ac0a85e0ea14','7c34fad0ae72c9494022587bfea96a2245f7efc742c4ed3a8aaf26fbf7cf2582','4a3b26f68408f4dee88f9f982e7085055078125e011f78062d0770c17ab300e6','a8206140fa2bf60c77c88f2bfc2351295b690e575a9ab2cbed014a3383146b39','b97f4440ae8e23ba8bfddb712dea99765c174d717c4d2f47e823543c32e35a12','7af33898e65832f285894c4a58f61304f9a1c7e66861f1a29f15e0fe386d123c','369f9c76e3a5afd514ee3874129b2b3030ee6d242d11ebda33fbc356639b5f57','1f178ef7f81f00557c68dda5999d5695ae6b2e2789f2f8e7582bb7c46d8702ae'}
   self.assertFalse(old&launcher.engine.known_hashes(m));self.assertEqual(self.api.config['version_code'],m['version_code'])
  def test_new_game_original_shows_install(self):
@@ -57,7 +57,7 @@ class ShippedManifestTests(unittest.TestCase):
    a._scan()
   s=a.get_state();self.assertEqual(s['current'],'미설치');self.assertEqual(s['install_label'],'한글패치 설치')
  def test_previous_game_install_not_offered(self):
-  # 0.6.5: 게임 200609용. 이전 게임(200534·200542·200551·200574·200578·200584·200596·200599)용 설치본 해시는 업데이트 대상이 아니므로 알 수 없는 파일로 본다
+  # 0.7.0: 게임 200609용(0.6.5 설치본은 업데이트 대상). 이전 게임(200534·200542·200551·200574·200578·200584·200596·200599)용 설치본 해시는 업데이트 대상이 아니므로 알 수 없는 파일로 본다
   from unittest.mock import Mock
   a=self.api;m=a.manifest;a.serial='TEST';fake=Mock();v53='e423a00c25479e923ea575d76d1c2ed6777b69a9d7afd08002242e7184391408'
   fake.run.return_value=('List of devices attached\nTEST device',0)

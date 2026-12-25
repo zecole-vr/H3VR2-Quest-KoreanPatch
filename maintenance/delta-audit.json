@@ -1,7 +1,7 @@
 {
   "source_bytes": 2901903281,
-  "target_bytes": 2944284621,
-  "payload_bytes": 112303505,
+  "target_bytes": 2943382914,
+  "payload_bytes": 30627896,
   "sections": [
     {
       "name": "manifest",
@@ -16,8 +16,8 @@
       "type": "UABP",
       "operation": "bsdiff",
       "source_bytes": 43421581,
-      "target_bytes": 43462388,
-      "payload_bytes": 5483003
+      "target_bytes": 43493635,
+      "payload_bytes": 107349
     },
     {
       "name": "footlong.base_Allies",
@@ -1304,80 +1304,80 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6323118,
-      "target_bytes": 6329001,
-      "payload_bytes": 481787
+      "target_bytes": 6324914,
+      "payload_bytes": 5019
     },
     {
       "name": "footlong.base_Reflex_EXP3",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6351989,
-      "target_bytes": 6365911,
-      "payload_bytes": 614695
+      "target_bytes": 6353170,
+      "payload_bytes": 4212
     },
     {
       "name": "footlong.base_Reflex_H507C",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 2061544,
-      "target_bytes": 2068825,
-      "payload_bytes": 242578
+      "target_bytes": 2062763,
+      "payload_bytes": 4112
     },
     {
       "name": "footlong.base_Reflex_H510C",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6489865,
-      "target_bytes": 6500050,
-      "payload_bytes": 532466
+      "target_bytes": 6491033,
+      "payload_bytes": 4420
     },
     {
       "name": "footlong.base_Reflex_MegadotPanner",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 2158482,
-      "target_bytes": 2163996,
-      "payload_bytes": 212188
+      "target_bytes": 2159672,
+      "payload_bytes": 4311
     },
     {
       "name": "footlong.base_Reflex_MicroT2",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 2995569,
-      "target_bytes": 3003170,
-      "payload_bytes": 346126
+      "target_bytes": 2997212,
+      "payload_bytes": 4381
     },
     {
       "name": "footlong.base_Reflex_RMR",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 458583,
-      "target_bytes": 462656,
-      "payload_bytes": 91851
+      "target_bytes": 458611,
+      "payload_bytes": 1272
     },
     {
       "name": "footlong.base_Reflex_S2Sight",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7110802,
-      "target_bytes": 7126421,
-      "payload_bytes": 654013
+      "target_bytes": 7111936,
+      "payload_bytes": 4189
     },
     {
       "name": "footlong.base_Reflex_SeeMoreRailroad",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 2154523,
-      "target_bytes": 2158213,
-      "payload_bytes": 192913
+      "target_bytes": 2156217,
+      "payload_bytes": 4118
     },
     {
       "name": "footlong.base_Reflex_SRO",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3544503,
-      "target_bytes": 3552372,
-      "payload_bytes": 481723
+      "target_bytes": 3546315,
+      "payload_bytes": 4982
     },
     {
       "name": "footlong.base_Riser_KRailRiserHigh",
@@ -1408,56 +1408,56 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 663505,
-      "target_bytes": 670699,
-      "payload_bytes": 146573
+      "target_bytes": 663543,
+      "payload_bytes": 1635
     },
     {
       "name": "footlong.base_Scope_3xMicroprism",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7231114,
-      "target_bytes": 7238947,
-      "payload_bytes": 567422
+      "target_bytes": 7232388,
+      "payload_bytes": 4986
     },
     {
       "name": "footlong.base_Scope_ACOGTA31",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6175425,
-      "target_bytes": 6182848,
-      "payload_bytes": 574470
+      "target_bytes": 6176141,
+      "payload_bytes": 2737
     },
     {
       "name": "footlong.base_Scope_GhostDR_1_4x",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7034717,
-      "target_bytes": 7043946,
-      "payload_bytes": 693319
+      "target_bytes": 7036077,
+      "payload_bytes": 5132
     },
     {
       "name": "footlong.base_Scope_MosinPU",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7217404,
-      "target_bytes": 7220605,
-      "payload_bytes": 411681
+      "target_bytes": 7218678,
+      "payload_bytes": 4391
     },
     {
       "name": "footlong.base_Scope_VRZ_1_6x24mm",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 8124957,
-      "target_bytes": 8132831,
-      "payload_bytes": 819263
+      "target_bytes": 8126521,
+      "payload_bytes": 5564
     },
     {
       "name": "footlong.base_Scope_VRZ_6_36x56mm",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7888153,
-      "target_bytes": 7895078,
-      "payload_bytes": 830895
+      "target_bytes": 7889675,
+      "payload_bytes": 5350
     },
     {
       "name": "footlong.base_Suppressor_KNT4",
@@ -2208,40 +2208,40 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 399311,
-      "target_bytes": 400312,
-      "payload_bytes": 55118
+      "target_bytes": 399337,
+      "payload_bytes": 2202
     },
     {
       "name": "footlong.base_AKM",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 405208,
-      "target_bytes": 406289,
-      "payload_bytes": 56355
+      "target_bytes": 405237,
+      "payload_bytes": 1955
     },
     {
       "name": "footlong.base_AKMS",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 13402278,
-      "target_bytes": 13414873,
-      "payload_bytes": 1402704
+      "target_bytes": 13404570,
+      "payload_bytes": 7724
     },
     {
       "name": "footlong.base_AKS74",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 395609,
-      "target_bytes": 396608,
-      "payload_bytes": 56125
+      "target_bytes": 395636,
+      "payload_bytes": 1955
     },
     {
       "name": "footlong.base_AKS74U",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 26309499,
-      "target_bytes": 26324712,
-      "payload_bytes": 2492355
+      "target_bytes": 26310433,
+      "payload_bytes": 4793
     },
     {
       "name": "footlong.base_CivFlattopAR15",
@@ -2272,8 +2272,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 442337,
-      "target_bytes": 446405,
-      "payload_bytes": 80118
+      "target_bytes": 443824,
+      "payload_bytes": 4693
     },
     {
       "name": "footlong.base_P90Magazine",
@@ -2320,16 +2320,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 409945,
-      "target_bytes": 411758,
-      "payload_bytes": 61494
+      "target_bytes": 412516,
+      "payload_bytes": 6011
     },
     {
       "name": "footlong.base_SCARH_CQC",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 401248,
-      "target_bytes": 403073,
-      "payload_bytes": 65755
+      "target_bytes": 403814,
+      "payload_bytes": 6281
     },
     {
       "name": "footlong.base_SCARH_Magazine10rd",
@@ -2368,24 +2368,24 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 412640,
-      "target_bytes": 414326,
-      "payload_bytes": 63076
+      "target_bytes": 413240,
+      "payload_bytes": 2499
     },
     {
       "name": "footlong.base_SCARL_CQC",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 416804,
-      "target_bytes": 418480,
-      "payload_bytes": 67551
+      "target_bytes": 417393,
+      "payload_bytes": 2271
     },
     {
       "name": "footlong.base_SPAS12",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 17693502,
-      "target_bytes": 17702436,
-      "payload_bytes": 1336989
+      "target_bytes": 17695196,
+      "payload_bytes": 5779
     },
     {
       "name": "footlong.base_USAS12",
@@ -2872,24 +2872,24 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 544547,
-      "target_bytes": 547456,
-      "payload_bytes": 91495
+      "target_bytes": 545685,
+      "payload_bytes": 4290
     },
     {
       "name": "footlong.base_M1911A1Longflopper",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6606066,
-      "target_bytes": 6612775,
-      "payload_bytes": 636459
+      "target_bytes": 6607202,
+      "payload_bytes": 4984
     },
     {
       "name": "footlong.base_Modern1911",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7449900,
-      "target_bytes": 7456925,
-      "payload_bytes": 696368
+      "target_bytes": 7451288,
+      "payload_bytes": 5652
     },
     {
       "name": "footlong.base_PPC",
@@ -3840,8 +3840,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1246693,
-      "target_bytes": 1351001,
-      "payload_bytes": 1028439
+      "target_bytes": 1350144,
+      "payload_bytes": 1021330
     },
     {
       "name": "footlong.base_Module_Actuator",
@@ -7224,8 +7224,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 521989,
-      "target_bytes": 527248,
-      "payload_bytes": 96366
+      "target_bytes": 521989,
+      "payload_bytes": 1750
     },
     {
       "name": "footlong.base_MeatmasBox",
@@ -7240,48 +7240,48 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 19529,
-      "target_bytes": 19720,
-      "payload_bytes": 7347
+      "target_bytes": 19526,
+      "payload_bytes": 258
     },
     {
       "name": "footlong.base_ATM",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 212562,
-      "target_bytes": 216941,
-      "payload_bytes": 67133
+      "target_bytes": 213161,
+      "payload_bytes": 1894
     },
     {
       "name": "footlong.base_ATM_Infected",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 25814,
-      "target_bytes": 26057,
-      "payload_bytes": 11109
+      "target_bytes": 28591,
+      "payload_bytes": 6909
     },
     {
       "name": "footlong.base_TippyTerminal",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 310221,
-      "target_bytes": 314168,
-      "payload_bytes": 75771
+      "target_bytes": 312214,
+      "payload_bytes": 5072
     },
     {
       "name": "footlong.base_TippyTerminal_Infected",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 51295,
-      "target_bytes": 51679,
-      "payload_bytes": 13693
+      "target_bytes": 53765,
+      "payload_bytes": 6188
     },
     {
       "name": "footlong.base_VendO",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 459049,
-      "target_bytes": 464791,
-      "payload_bytes": 195078
+      "target_bytes": 461934,
+      "payload_bytes": 7937
     },
     {
       "name": "footlong.base_5kgTungstenCube",
@@ -7608,8 +7608,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 5484252,
-      "target_bytes": 5496913,
-      "payload_bytes": 470990
+      "target_bytes": 5485656,
+      "payload_bytes": 4447
     },
     {
       "name": "footlong.base_SoSecRig",
@@ -8360,48 +8360,48 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 28230225,
-      "target_bytes": 28258314,
-      "payload_bytes": 1878322
+      "target_bytes": 28237655,
+      "payload_bytes": 17480
     },
     {
       "name": "footlong.base_ChallengesRange",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1339842,
-      "target_bytes": 1345759,
-      "payload_bytes": 214123
+      "target_bytes": 1342829,
+      "payload_bytes": 11688
     },
     {
       "name": "footlong.base_ChallengesRangeLarge",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 16320776,
-      "target_bytes": 16380291,
-      "payload_bytes": 2085612
+      "target_bytes": 16329214,
+      "payload_bytes": 23472
     },
     {
       "name": "footlong.base_Facility",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 288340,
-      "target_bytes": 291146,
-      "payload_bytes": 89515
+      "target_bytes": 290268,
+      "payload_bytes": 8783
     },
     {
       "name": "footlong.base_FacilityScoreboard",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 366578,
-      "target_bytes": 370987,
-      "payload_bytes": 114698
+      "target_bytes": 371219,
+      "payload_bytes": 14545
     },
     {
       "name": "footlong.base_Hub",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 34613927,
-      "target_bytes": 37188626,
-      "payload_bytes": 12529674
+      "target_bytes": 37121051,
+      "payload_bytes": 6499100
     },
     {
       "name": "footlong.base_ProcGenDummyLightProbes",
@@ -8416,56 +8416,56 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 10540409,
-      "target_bytes": 10563445,
-      "payload_bytes": 929091
+      "target_bytes": 10545985,
+      "payload_bytes": 18813
     },
     {
       "name": "footlong.base_Sandbox_Duney",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 5702164,
-      "target_bytes": 5708883,
-      "payload_bytes": 679246
+      "target_bytes": 5708572,
+      "payload_bytes": 18201
     },
     {
       "name": "footlong.base_Sandbox_Hangar",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 32881926,
-      "target_bytes": 32899815,
-      "payload_bytes": 2703154
+      "target_bytes": 32887968,
+      "payload_bytes": 17410
     },
     {
       "name": "footlong.base_Sandbox_IndoorRange",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1884132,
-      "target_bytes": 1891559,
-      "payload_bytes": 353004
+      "target_bytes": 1889693,
+      "payload_bytes": 18422
     },
     {
       "name": "footlong.base_Sandbox_SniperRange",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 4622580,
-      "target_bytes": 4631413,
-      "payload_bytes": 646393
+      "target_bytes": 4627825,
+      "payload_bytes": 18139
     },
     {
       "name": "footlong.base_SceneDef_Sandbox_DevScene",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 18176572,
-      "target_bytes": 18202325,
-      "payload_bytes": 2455630
+      "target_bytes": 18183128,
+      "payload_bytes": 17435
     },
     {
       "name": "footlong.base_StartScreen",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 728986,
-      "target_bytes": 978280,
-      "payload_bytes": 393544
+      "target_bytes": 978547,
+      "payload_bytes": 233102
     },
     {
       "name": "footlong.base_ScopeReticle_ACOG_Chevron_556",
@@ -9128,8 +9128,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 286860,
-      "target_bytes": 287331,
-      "payload_bytes": 20508
+      "target_bytes": 287852,
+      "payload_bytes": 786
     },
     {
       "name": "footlong.base_Room_Bunker_Checkpoint_Pit",
@@ -9168,16 +9168,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 2356757,
-      "target_bytes": 2708689,
-      "payload_bytes": 1208049
+      "target_bytes": 2710624,
+      "payload_bytes": 990099
     },
     {
       "name": "footlong.base_Room_Bunker_GiantSpawnInfected",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1721194,
-      "target_bytes": 1716344,
-      "payload_bytes": 258811
+      "target_bytes": 1723222,
+      "payload_bytes": 6701
     },
     {
       "name": "footlong.base_Room_Bunker_HallBreak_Botanical_111_A",
@@ -9392,32 +9392,32 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 280407,
-      "target_bytes": 280226,
-      "payload_bytes": 20559
+      "target_bytes": 281107,
+      "payload_bytes": 523
     },
     {
       "name": "footlong.base_Room_Bunker_NPC_HoardingMeat",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 284950,
-      "target_bytes": 285209,
-      "payload_bytes": 17014
+      "target_bytes": 285671,
+      "payload_bytes": 975
     },
     {
       "name": "footlong.base_Room_Bunker_NPC_PocketMeat",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 227378,
-      "target_bytes": 229008,
-      "payload_bytes": 20628
+      "target_bytes": 228063,
+      "payload_bytes": 631
     },
     {
       "name": "footlong.base_Room_Bunker_NPC_StarterMeat",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 284591,
-      "target_bytes": 284950,
-      "payload_bytes": 19207
+      "target_bytes": 285298,
+      "payload_bytes": 638
     },
     {
       "name": "footlong.base_Room_Bunker_SimpleCheckPoint1",
@@ -9568,8 +9568,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1252260,
-      "target_bytes": 1486348,
-      "payload_bytes": 1129387
+      "target_bytes": 1487769,
+      "payload_bytes": 1093977
     },
     {
       "name": "footlong.base_Room_Bunker_Supply_SecOfficeC",
@@ -9656,8 +9656,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 380736,
-      "target_bytes": 381502,
-      "payload_bytes": 32804
+      "target_bytes": 381956,
+      "payload_bytes": 5053
     },
     {
       "name": "footlong.base_Room_Bunker_Trenches",
@@ -10096,8 +10096,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 479798,
-      "target_bytes": 480690,
-      "payload_bytes": 54631
+      "target_bytes": 480443,
+      "payload_bytes": 2157
     },
     {
       "name": "footlong.base_Habs_Room_Hub_22_A_Dark",
@@ -10112,32 +10112,32 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 467956,
-      "target_bytes": 464827,
-      "payload_bytes": 48043
+      "target_bytes": 470065,
+      "payload_bytes": 5139
     },
     {
       "name": "footlong.base_Habs_Room_Hub_22_C",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 463384,
-      "target_bytes": 458205,
-      "payload_bytes": 48419
+      "target_bytes": 464037,
+      "payload_bytes": 2382
     },
     {
       "name": "footlong.base_Habs_Room_Hub_33_A",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 556886,
-      "target_bytes": 555864,
-      "payload_bytes": 113957
+      "target_bytes": 557489,
+      "payload_bytes": 2656
     },
     {
       "name": "footlong.base_Habs_Room_Hub_33_B",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1135312,
-      "target_bytes": 1136045,
-      "payload_bytes": 169998
+      "target_bytes": 1137390,
+      "payload_bytes": 6918
     },
     {
       "name": "footlong.base_Habs_Room_Quarters_23_A",
@@ -10200,48 +10200,48 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3357768,
-      "target_bytes": 3365749,
-      "payload_bytes": 550550
+      "target_bytes": 3361567,
+      "payload_bytes": 10351
     },
     {
       "name": "footlong.base_Room_Bunker_Trainstation_1_UpperReach",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3297094,
-      "target_bytes": 3286743,
-      "payload_bytes": 562787
+      "target_bytes": 3301053,
+      "payload_bytes": 10846
     },
     {
       "name": "footlong.base_Room_Bunker_Trainstation_2_Offices",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3422710,
-      "target_bytes": 3399539,
-      "payload_bytes": 617204
+      "target_bytes": 3427372,
+      "payload_bytes": 13039
     },
     {
       "name": "footlong.base_Room_Bunker_Trainstation_3_Warehouse",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 5729378,
-      "target_bytes": 5734213,
-      "payload_bytes": 913774
+      "target_bytes": 5733226,
+      "payload_bytes": 11465
     },
     {
       "name": "footlong.base_Room_Bunker_Trainstation_4_Habs",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3582462,
-      "target_bytes": 3587673,
-      "payload_bytes": 774011
+      "target_bytes": 3586646,
+      "payload_bytes": 13178
     },
     {
       "name": "footlong.base_Room_Bunker_Trainstation_5_Stilts",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3833607,
-      "target_bytes": 3824873,
-      "payload_bytes": 715508
+      "target_bytes": 3837895,
+      "payload_bytes": 15314
     },
     {
       "name": "footlong.base_Room_ElevatorShaft_Wide_A",
@@ -10576,8 +10576,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 2921419,
-      "target_bytes": 2939843,
-      "payload_bytes": 425623
+      "target_bytes": 2921428,
+      "payload_bytes": 1951
     },
     {
       "name": "footlong.base_Room_Stilts_A",
@@ -10592,8 +10592,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3068790,
-      "target_bytes": 3066022,
-      "payload_bytes": 877749
+      "target_bytes": 3070362,
+      "payload_bytes": 6828
     },
     {
       "name": "footlong.base_Room_Stilts_C",
@@ -12408,8 +12408,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 600238,
-      "target_bytes": 3779256,
-      "payload_bytes": 2724703
+      "target_bytes": 3706780,
+      "payload_bytes": 2382081
     },
     {
       "name": "footlong.base_dedup_684e8e58",
@@ -12456,24 +12456,24 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1046004,
-      "target_bytes": 7532850,
-      "payload_bytes": 4535911
+      "target_bytes": 7600810,
+      "payload_bytes": 136870
     },
     {
       "name": "footlong.base_dedup_ee22a0bb",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 133212,
-      "target_bytes": 5154856,
-      "payload_bytes": 3888533
+      "target_bytes": 5088516,
+      "payload_bytes": 101185
     },
     {
       "name": "footlong.base_dedup_52926881",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 141005,
-      "target_bytes": 3283678,
-      "payload_bytes": 2408109
+      "target_bytes": 3204438,
+      "payload_bytes": 65437
     },
     {
       "name": "footlong.base_dedup_c75eaace",
@@ -12488,16 +12488,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 128525,
-      "target_bytes": 3252554,
-      "payload_bytes": 2403047
+      "target_bytes": 3230225,
+      "payload_bytes": 70953
     },
     {
       "name": "footlong.base_dedup_01a516a6",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 140580,
-      "target_bytes": 3103123,
-      "payload_bytes": 2342168
+      "target_bytes": 3090031,
+      "payload_bytes": 32114
     },
     {
       "name": "footlong.base_dedup_017ab783",
@@ -12976,8 +12976,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 325003,
-      "target_bytes": 418163,
-      "payload_bytes": 170121
+      "target_bytes": 415966,
+      "payload_bytes": 106774
     },
     {
       "name": "footlong.base_dedup_23302897",
@@ -13136,8 +13136,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 111562,
-      "target_bytes": 3103310,
-      "payload_bytes": 2408247
+      "target_bytes": 3029478,
+      "payload_bytes": 35540
     },
     {
       "name": "footlong.base_dedup_4f92264b",
@@ -13240,16 +13240,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6355659,
-      "target_bytes": 6814038,
-      "payload_bytes": 6588077
+      "target_bytes": 6811930,
+      "payload_bytes": 6592529
     },
     {
       "name": "footlong.base_dedup_2adb1fab",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 356799,
-      "target_bytes": 365184,
-      "payload_bytes": 223527
+      "target_bytes": 365452,
+      "payload_bytes": 214885
     },
     {
       "name": "footlong.base_dedup_3d3d0d97",
@@ -14232,8 +14232,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 29387,
-      "target_bytes": 29590,
-      "payload_bytes": 4318
+      "target_bytes": 29401,
+      "payload_bytes": 267
     },
     {
       "name": "footlong.base_dedup_6cae59e3",
@@ -14696,8 +14696,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7828560,
-      "target_bytes": 7841432,
-      "payload_bytes": 702839
+      "target_bytes": 7835839,
+      "payload_bytes": 65051
     },
     {
       "name": "footlong.base_dedup_5970324d",
@@ -14712,8 +14712,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 6379143,
-      "target_bytes": 6477003,
-      "payload_bytes": 2196361
+      "target_bytes": 6383098,
+      "payload_bytes": 14264
     },
     {
       "name": "footlong.base_dedup_db37273b",
@@ -14736,8 +14736,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 26582,
-      "target_bytes": 35976,
-      "payload_bytes": 24514
+      "target_bytes": 35858,
+      "payload_bytes": 22206
     },
     {
       "name": "footlong.base_dedup_95346c24",
@@ -15200,16 +15200,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 17572040,
-      "target_bytes": 20756011,
-      "payload_bytes": 10031966
+      "target_bytes": 20663621,
+      "payload_bytes": 75283
     },
     {
       "name": "footlong.base_dedup_c74e2892",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 1116379,
-      "target_bytes": 2022261,
-      "payload_bytes": 831680
+      "target_bytes": 1953263,
+      "payload_bytes": 550002
     },
     {
       "name": "footlong.base_dedup_6e47b044",
@@ -15696,8 +15696,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 17069,
-      "target_bytes": 17277,
-      "payload_bytes": 5522
+      "target_bytes": 17085,
+      "payload_bytes": 1049
     },
     {
       "name": "footlong.base_dedup_78a86566",
@@ -16072,8 +16072,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 3015358,
-      "target_bytes": 6055984,
-      "payload_bytes": 3614127
+      "target_bytes": 5987977,
+      "payload_bytes": 48886
     },
     {
       "name": "footlong.base_dedup_f0d10d1e",
@@ -16288,8 +16288,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 807433,
-      "target_bytes": 1003827,
-      "payload_bytes": 959588
+      "target_bytes": 1003093,
+      "payload_bytes": 960229
     },
     {
       "name": "footlong.base_dedup_e2a63ad9",
@@ -16496,8 +16496,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 30033,
-      "target_bytes": 30458,
-      "payload_bytes": 10917
+      "target_bytes": 30065,
+      "payload_bytes": 1194
     },
     {
       "name": "footlong.base_dedup_7f0422ea",
@@ -16816,8 +16816,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 521409,
-      "target_bytes": 524110,
-      "payload_bytes": 499305
+      "target_bytes": 523789,
+      "payload_bytes": 499412
     },
     {
       "name": "footlong.base_dedup_ce9157ec",
@@ -17696,8 +17696,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 10634,
-      "target_bytes": 10773,
-      "payload_bytes": 3712
+      "target_bytes": 10899,
+      "payload_bytes": 1288
     },
     {
       "name": "footlong.base_dedup_d3b3c3ce",
@@ -19624,8 +19624,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 160152,
-      "target_bytes": 979900,
-      "payload_bytes": 942262
+      "target_bytes": 979434,
+      "payload_bytes": 939392
     },
     {
       "name": "footlong.base_dedup_db5e889e",
@@ -19704,16 +19704,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 892880,
-      "target_bytes": 1128309,
-      "payload_bytes": 1094947
+      "target_bytes": 1127863,
+      "payload_bytes": 1093090
     },
     {
       "name": "footlong.base_dedup_97bead1b",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 882631,
-      "target_bytes": 1098285,
-      "payload_bytes": 1063081
+      "target_bytes": 1097737,
+      "payload_bytes": 1061437
     },
     {
       "name": "footlong.base_dedup_421fc3a4",
@@ -19808,8 +19808,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 383608,
-      "target_bytes": 384125,
-      "payload_bytes": 33244
+      "target_bytes": 386463,
+      "payload_bytes": 7189
     },
     {
       "name": "footlong.base_dedup_36439e15",
@@ -20128,8 +20128,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 872531,
-      "target_bytes": 1086470,
-      "payload_bytes": 1055425
+      "target_bytes": 1086003,
+      "payload_bytes": 1053521
     },
     {
       "name": "footlong.base_dedup_d0b7d0aa",
@@ -20168,8 +20168,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 896272,
-      "target_bytes": 1137055,
-      "payload_bytes": 1104297
+      "target_bytes": 1136658,
+      "payload_bytes": 1102640
     },
     {
       "name": "footlong.base_dedup_e16acad2",
@@ -20416,8 +20416,8 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 875163,
-      "target_bytes": 1080339,
-      "payload_bytes": 1047462
+      "target_bytes": 1079821,
+      "payload_bytes": 1045445
     },
     {
       "name": "footlong.base_dedup_310a308d",
@@ -21888,16 +21888,16 @@
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 7973849,
-      "target_bytes": 8734565,
-      "payload_bytes": 2142337
+      "target_bytes": 8716182,
+      "payload_bytes": 870193
     },
     {
       "name": "footlong.base_dedup_c32fcf84",
       "type": "UABR",
       "operation": "bsdiff",
       "source_bytes": 167818,
-      "target_bytes": 978743,
-      "payload_bytes": 941197
+      "target_bytes": 978321,
+      "payload_bytes": 938379
     },
     {
       "name": "footlong.base_dedup_9545f46f",
